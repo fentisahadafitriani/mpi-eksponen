@@ -1,0 +1,2929 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jenis-Jenis Sampah dan Cara Memilah Sampah dengan Benar - Kelas 1 SD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            fredoka: ['Fredoka', 'cursive', 'sans-serif'],
+            nunito: ['Nunito', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    input {
+      user-select: text;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #1b3b24;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .font-title {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Fixed 1280x720 16:9 Stage Wrapper */
+    #viewport-wrapper {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #2d5a36 0%, #142b19 100%);
+    }
+
+    #stage {
+      width: 1280px;
+      height: 720px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      background: #66ccff;
+      transform-origin: center center;
+      flex-shrink: 0;
+    }
+
+    /* Cartoon text stroke matching slide illustrations */
+    .stroke-white-sm {
+      -webkit-text-stroke: 4px #ffffff;
+      paint-order: stroke fill;
+      filter: drop-shadow(0 3px 0 rgba(45, 27, 14, 0.45));
+    }
+
+    .stroke-white-lg {
+      -webkit-text-stroke: 8px #ffffff;
+      paint-order: stroke fill;
+      filter: drop-shadow(0 5px 0 rgba(45, 27, 14, 0.52));
+    }
+
+    .stroke-dark-sm {
+      -webkit-text-stroke: 3.5px #2d1b0e;
+      paint-order: stroke fill;
+      text-shadow: 0 2px 0 #2d1b0e;
+    }
+
+    /* Ornate Honey-Oak Wooden Plank */
+    .wood-plank {
+      background:
+        repeating-linear-gradient(
+          180deg,
+          rgba(143, 76, 18, 0.14) 0px,
+          rgba(143, 76, 18, 0.14) 2px,
+          transparent 2px,
+          transparent 14px
+        ),
+        linear-gradient(180deg, #f6b656 0%, #e48f29 50%, #c86d11 100%);
+      border: 4px solid #4a2308;
+      box-shadow:
+        0 7px 0 #4a2308,
+        inset 0 4px 0 #ffe08a,
+        inset 0 -4px 0 #9e5006;
+      position: relative;
+    }
+
+    /* Glossy Cartoon Buttons */
+    .btn-glossy {
+      border: 3.5px solid #2d1b0e;
+      box-shadow: 0 5px 0 #2d1b0e, inset 0 3px 0 rgba(255, 255, 255, 0.55);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+    }
+    .btn-glossy:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: 0 7px 0 #2d1b0e, inset 0 3px 0 rgba(255, 255, 255, 0.65);
+    }
+    .btn-glossy:active {
+      transform: translateY(4px);
+      box-shadow: 0 1px 0 #2d1b0e;
+    }
+
+    .btn-circle-blue {
+      width: 58px;
+      height: 58px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #4dabf7 0%, #1c7ed6 100%);
+      border: 3.5px solid #ffffff;
+      box-shadow: 0 4px 0 #184e87, 0 0 0 3px #184e87;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      transition: transform 0.12s ease;
+    }
+    .btn-circle-blue:hover {
+      transform: scale(1.07);
+    }
+    .btn-circle-blue:active {
+      transform: scale(0.95);
+    }
+
+    /* Storybook Cream Panel */
+    .story-card {
+      background: #fffdf4;
+      border: 4px solid #e09f3e;
+      box-shadow: 0 5px 0 rgba(89, 46, 11, 0.25);
+    }
+
+    /* Animations */
+    @keyframes floatCloud {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(16px); }
+    }
+    @keyframes softBounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes binShake {
+      0%, 100% { transform: rotate(0deg) translateX(0); }
+      20% { transform: rotate(-6deg) translateX(-8px); }
+      40% { transform: rotate(6deg) translateX(8px); }
+      60% { transform: rotate(-4deg) translateX(-5px); }
+      80% { transform: rotate(4deg) translateX(5px); }
+    }
+    @keyframes binCelebrate {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.12) translateY(-10px); }
+      70% { transform: scale(0.96); }
+      100% { transform: scale(1); }
+    }
+    @keyframes popScale {
+      0% { transform: scale(0.85); opacity: 0; }
+      70% { transform: scale(1.03); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes butterflyFly {
+      0%, 100% { transform: translate(0, 0) rotate(-6deg) scaleX(1); }
+      33% { transform: translate(14px, -12px) rotate(5deg) scaleX(0.75); }
+      66% { transform: translate(26px, -3px) rotate(-4deg) scaleX(1); }
+    }
+    @keyframes confettiDrop {
+      0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(420px) rotate(540deg); opacity: 0; }
+    }
+    @keyframes flyIntoBin {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      60% { transform: translateY(90px) scale(0.65); opacity: 0.9; }
+      100% { transform: translateY(145px) scale(0.2); opacity: 0; }
+    }
+
+    .anim-cloud { animation: floatCloud 9s ease-in-out infinite; }
+    .anim-bounce { animation: softBounce 2.6s ease-in-out infinite; }
+    .anim-shake { animation: binShake 0.48s ease-in-out; }
+    .anim-celebrate { animation: binCelebrate 0.55s ease-out; }
+    .anim-pop { animation: popScale 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-butterfly { animation: butterflyFly 5s ease-in-out infinite; }
+    .anim-fly-bin { animation: flyIntoBin 0.48s ease-in forwards; }
+
+    .confetti-bit {
+      position: absolute;
+      width: 13px;
+      height: 13px;
+      border: 2px solid #2d1b0e;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 60;
+      animation: confettiDrop 1.45s ease-out forwards;
+    }
+
+    /* Custom thin scrollbar for table in Page 10 */
+    .custom-scroll::-webkit-scrollbar {
+      width: 8px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #fff3bf;
+      border-radius: 8px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #e09f3e;
+      border-radius: 8px;
+    }
+
+    /* Clean A4 Print Layout for Student Report */
+    @media print {
+      html, body {
+        width: auto !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: #ffffff !important;
+      }
+      #viewport-wrapper {
+        display: none !important;
+      }
+      #print-report-container {
+        display: block !important;
+        width: 100% !important;
+        padding: 16px !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- MAIN 16:9 VIEWPORT & SCALED STAGE -->
+  <div id="viewport-wrapper">
+    <div id="stage">
+      <!-- Persistent Richly Layered 2D Storybook Schoolyard & Meadow Backdrop -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 1280 720" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#29a3ff"/>
+            <stop offset="55%" stop-color="#7cd4ff"/>
+            <stop offset="100%" stop-color="#d8f5ff"/>
+          </linearGradient>
+          <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff9db" stop-opacity="0.9"/>
+            <stop offset="55%" stop-color="#ffe066" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#ffe066" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="78%" stop-color="#f1f8ff"/>
+            <stop offset="100%" stop-color="#cfe8ff"/>
+          </linearGradient>
+          <linearGradient id="farHillGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9be858"/>
+            <stop offset="100%" stop-color="#69cc33"/>
+          </linearGradient>
+          <linearGradient id="midHillGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7ce043"/>
+            <stop offset="100%" stop-color="#4cb825"/>
+          </linearGradient>
+          <linearGradient id="grassGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#82ea46"/>
+            <stop offset="45%" stop-color="#58cb2d"/>
+            <stop offset="100%" stop-color="#379e1c"/>
+          </linearGradient>
+          <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ff6b5b"/>
+            <stop offset="100%" stop-color="#d93829"/>
+          </linearGradient>
+          <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fff6d6"/>
+            <stop offset="100%" stop-color="#f5df9c"/>
+          </linearGradient>
+          <radialGradient id="canopyLight" cx="35%" cy="30%" r="70%">
+            <stop offset="0%" stop-color="#8ce965"/>
+            <stop offset="65%" stop-color="#46bd38"/>
+            <stop offset="100%" stop-color="#288c24"/>
+          </radialGradient>
+          <filter id="softDrop" x="-15%" y="-15%" width="130%" height="130%">
+            <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1e293b" flood-opacity="0.24"/>
+          </filter>
+        </defs>
+
+        <!-- Sky & Warm Sun Glow -->
+        <rect width="1280" height="720" fill="url(#skyGrad)"/>
+        <circle cx="880" cy="110" r="190" fill="url(#sunGlow)"/>
+
+        <!-- Fluffy Shaded Cumulus Clouds -->
+        <g class="anim-cloud" filter="url(#softDrop)">
+          <path d="M95 118 C95 92, 132 82, 148 104 C164 74, 214 74, 230 104 C256 92, 286 112, 276 138 C286 158, 260 172, 234 172 L112 172 C82 172, 72 138, 95 118 Z" fill="url(#cloudGrad)"/>
+        </g>
+        <g class="anim-cloud" style="animation-delay: -3.5s;" filter="url(#softDrop)">
+          <path d="M975 112 C975 88, 1010 78, 1026 98 C1042 70, 1090 70, 1106 98 C1130 88, 1158 106, 1148 130 C1158 150, 1134 162, 1110 162 L992 162 C964 162, 954 130, 975 112 Z" fill="url(#cloudGrad)"/>
+        </g>
+        <g class="anim-cloud" style="animation-delay: -6s;" opacity="0.85">
+          <path d="M560 72 C560 56, 584 50, 595 62 C606 44, 638 44, 648 62 C664 56, 682 68, 676 84 C682 96, 666 104, 650 104 L570 104 C552 104, 546 84, 560 72 Z" fill="url(#cloudGrad)"/>
+        </g>
+
+        <!-- Distant Soft Green Hills & Tree Silhouettes -->
+        <path d="M-20 485 Q280 385 640 475 T1300 435 L1300 720 L-20 720 Z" fill="url(#farHillGrad)"/>
+        <g fill="#5ec435" opacity="0.75">
+          <circle cx="310" cy="445" r="42"/><circle cx="352" cy="452" r="36"/><circle cx="395" cy="446" r="40"/>
+          <circle cx="880" cy="458" r="44"/><circle cx="928" cy="450" r="38"/><circle cx="972" cy="460" r="42"/>
+        </g>
+        <path d="M-20 525 Q420 450 860 520 T1300 495 L1300 720 L-20 720 Z" fill="url(#midHillGrad)"/>
+
+        <!-- Left Indonesian Elementary Schoolhouse ("SD") with Terracotta Roof & Clock Tower -->
+        <g transform="translate(6, 218)" filter="url(#softDrop)">
+          <rect x="20" y="112" width="242" height="182" rx="8" fill="url(#wallGrad)" stroke="#5c2d0c" stroke-width="3.5"/>
+          <polygon points="2,116 141,40 280,116" fill="url(#roofGrad)" stroke="#5c2d0c" stroke-width="3.5" stroke-linejoin="round"/>
+          <line x1="22" y1="104" x2="260" y2="104" stroke="#b5281c" stroke-width="3"/>
+          <rect x="108" y="12" width="66" height="48" rx="5" fill="#ffe89e" stroke="#5c2d0c" stroke-width="3.5"/>
+          <polygon points="96,16 141,-16 186,16" fill="url(#roofGrad)" stroke="#5c2d0c" stroke-width="3.5" stroke-linejoin="round"/>
+          <circle cx="141" cy="36" r="16" fill="#ffffff" stroke="#5c2d0c" stroke-width="3"/>
+          <path d="M141 36 L141 26 M141 36 L149 36" stroke="#2d1b14" stroke-width="2.5" stroke-linecap="round"/>
+          <g stroke="#5c2d0c" stroke-width="2.5">
+            <rect x="38" y="132" width="52" height="48" rx="5" fill="#ffffff"/>
+            <rect x="42" y="136" width="44" height="40" rx="3" fill="#66c2ff"/>
+            <line x1="64" y1="136" x2="64" y2="176"/><line x1="42" y1="156" x2="86" y2="156"/>
+
+            <rect x="115" y="132" width="52" height="48" rx="5" fill="#ffffff"/>
+            <rect x="119" y="136" width="44" height="40" rx="3" fill="#66c2ff"/>
+            <line x1="141" y1="136" x2="141" y2="176"/><line x1="119" y1="156" x2="163" y2="156"/>
+
+            <rect x="192" y="132" width="52" height="48" rx="5" fill="#ffffff"/>
+            <rect x="196" y="136" width="44" height="40" rx="3" fill="#66c2ff"/>
+            <line x1="218" y1="136" x2="218" y2="176"/><line x1="196" y1="156" x2="240" y2="156"/>
+
+            <rect x="38" y="196" width="52" height="48" rx="5" fill="#ffffff"/>
+            <rect x="42" y="200" width="44" height="40" rx="3" fill="#66c2ff"/>
+
+            <rect x="192" y="196" width="52" height="48" rx="5" fill="#ffffff"/>
+            <rect x="196" y="200" width="44" height="40" rx="3" fill="#66c2ff"/>
+          </g>
+          <rect x="117" y="196" width="48" height="96" rx="5" fill="#c97a32" stroke="#5c2d0c" stroke-width="3"/>
+          <line x1="141" y1="196" x2="141" y2="292" stroke="#5c2d0c" stroke-width="2.5"/>
+          <circle cx="135" cy="246" r="3" fill="#ffd43b"/>
+          <circle cx="147" cy="246" r="3" fill="#ffd43b"/>
+        </g>
+
+        <!-- Wooden Picket Fence on Right -->
+        <g transform="translate(1015, 444)" fill="#e8a454" stroke="#5c2d0c" stroke-width="2.5">
+          <rect x="0" y="16" width="265" height="10" rx="3"/>
+          <rect x="0" y="44" width="265" height="10" rx="3"/>
+          <polygon points="14,0 28,0 28,74 14,74"/>
+          <polygon points="54,0 68,0 68,74 54,74"/>
+          <polygon points="94,0 108,0 108,74 94,74"/>
+          <polygon points="134,0 148,0 148,74 134,74"/>
+          <polygon points="174,0 188,0 188,74 174,74"/>
+          <polygon points="214,0 228,0 228,74 214,74"/>
+        </g>
+
+        <!-- Lush Shaded Canopy Trees on Right & Far Left -->
+        <g transform="translate(1105, 175)" filter="url(#softDrop)">
+          <path d="M74 195 L112 195 L118 348 L68 348 Z" fill="#8d5524" stroke="#4a2810" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M84 210 L82 340" stroke="#a66832" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="92" cy="155" r="78" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+          <circle cx="40" cy="185" r="56" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+          <circle cx="144" cy="185" r="56" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+          <circle cx="92" cy="96" r="60" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+        </g>
+        <g transform="translate(-38, 190)">
+          <circle cx="55" cy="120" r="66" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+          <circle cx="95" cy="155" r="52" fill="url(#canopyLight)" stroke="#236b20" stroke-width="3.5"/>
+        </g>
+
+        <!-- Main Foreground Meadow -->
+        <path d="M-20 552 Q340 518 680 552 T1300 538 L1300 720 L-20 720 Z" fill="url(#grassGrad)"/>
+        <g fill="#3ca822" opacity="0.65">
+          <path d="M360 610 L366 596 L372 610 L378 598 L382 610 Z"/>
+          <path d="M620 635 L626 621 L632 635 L638 623 L642 635 Z"/>
+          <path d="M890 605 L896 591 L902 605 L908 593 L912 605 Z"/>
+        </g>
+
+        <!-- Foreground Corner Leaf Clusters & 5-Petal White/Pink Daisies -->
+        <g transform="translate(36, 638)">
+          <circle cx="4" cy="40" r="44" fill="#278c2c" stroke="#184d1b" stroke-width="3"/>
+          <circle cx="52" cy="30" r="50" fill="#3bb54a" stroke="#184d1b" stroke-width="3"/>
+          <circle cx="104" cy="42" r="40" fill="#278c2c" stroke="#184d1b" stroke-width="3"/>
+          <g transform="translate(22, 24)">
+            <circle cx="0" cy="-9" r="6.5" fill="#fff"/><circle cx="8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="5.5" cy="7.5" r="6.5" fill="#fff"/><circle cx="-5.5" cy="7.5" r="6.5" fill="#fff"/>
+            <circle cx="-8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="0" cy="0" r="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+          <g transform="translate(88, 34)">
+            <circle cx="0" cy="-8.5" r="6" fill="#ff7eb6"/><circle cx="8" cy="-2.5" r="6" fill="#ff7eb6"/>
+            <circle cx="5" cy="7" r="6" fill="#ff7eb6"/><circle cx="-5" cy="7" r="6" fill="#ff7eb6"/>
+            <circle cx="-8" cy="-2.5" r="6" fill="#ff7eb6"/>
+            <circle cx="0" cy="0" r="5.5" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+          <g transform="translate(162, 46)">
+            <circle cx="0" cy="-9" r="6.5" fill="#fff"/><circle cx="8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="5.5" cy="7.5" r="6.5" fill="#fff"/><circle cx="-5.5" cy="7.5" r="6.5" fill="#fff"/>
+            <circle cx="-8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="0" cy="0" r="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+        </g>
+
+        <g transform="translate(1035, 635)">
+          <circle cx="38" cy="44" r="42" fill="#278c2c" stroke="#184d1b" stroke-width="3"/>
+          <circle cx="92" cy="30" r="52" fill="#3bb54a" stroke="#184d1b" stroke-width="3"/>
+          <circle cx="150" cy="36" r="48" fill="#278c2c" stroke="#184d1b" stroke-width="3"/>
+          <circle cx="202" cy="44" r="42" fill="#3bb54a" stroke="#184d1b" stroke-width="3"/>
+          <g transform="translate(68, 34)">
+            <circle cx="0" cy="-9" r="6.5" fill="#fff"/><circle cx="8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="5.5" cy="7.5" r="6.5" fill="#fff"/><circle cx="-5.5" cy="7.5" r="6.5" fill="#fff"/>
+            <circle cx="-8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="0" cy="0" r="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+          <g transform="translate(136, 20)">
+            <circle cx="0" cy="-9" r="6.5" fill="#ff7eb6"/><circle cx="8.5" cy="-3" r="6.5" fill="#ff7eb6"/>
+            <circle cx="5.5" cy="7.5" r="6.5" fill="#ff7eb6"/><circle cx="-5.5" cy="7.5" r="6.5" fill="#ff7eb6"/>
+            <circle cx="-8.5" cy="-3" r="6.5" fill="#ff7eb6"/>
+            <circle cx="0" cy="0" r="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+          <g transform="translate(188, 38)">
+            <circle cx="0" cy="-9" r="6.5" fill="#fff"/><circle cx="8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="5.5" cy="7.5" r="6.5" fill="#fff"/><circle cx="-5.5" cy="7.5" r="6.5" fill="#fff"/>
+            <circle cx="-8.5" cy="-3" r="6.5" fill="#fff"/>
+            <circle cx="0" cy="0" r="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+          </g>
+        </g>
+      </svg>
+
+      <!-- DYNAMIC SLIDE LAYER (1280x720) -->
+      <div id="slide-root" class="relative z-10 w-full h-full"></div>
+
+      <!-- MODAL NOTICE (NO ALERT()) -->
+      <div id="stage-modal" class="hidden absolute inset-0 bg-black/45 backdrop-blur-sm z-50 items-center justify-center">
+        <div id="stage-modal-content" class="bg-[#fffdf4] border-4 border-[#592e0b] rounded-3xl p-6 max-w-md w-full text-center shadow-2xl anim-pop"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIDDEN A4 PRINTABLE REPORT CONTAINER -->
+  <div id="print-report-container" class="hidden"></div>
+
+  <script>
+    // =========================================================================
+    // 0. SAFE STRING ESCAPER & STANDALONE HTML DOWNLOADER
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function downloadHtmlFile() {
+      try {
+        const docClone = document.documentElement.cloneNode(true);
+        const rootClone = docClone.querySelector('#slide-root');
+        if (rootClone) rootClone.innerHTML = '';
+        const printClone = docClone.querySelector('#print-report-container');
+        if (printClone) printClone.innerHTML = '';
+        const modalClone = docClone.querySelector('#stage-modal');
+        if (modalClone) {
+          modalClone.classList.add('hidden');
+          modalClone.classList.remove('flex');
+        }
+        docClone.querySelectorAll('.confetti-bit').forEach(el => el.remove());
+
+        const htmlString = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'pemilah_sampah_kelas_1_sd.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+      } catch (e) {
+        showModal(`
+          <div class="text-4xl mb-2">💾</div>
+          <h3 class="font-title font-bold text-2xl text-[#183153] mb-2">Unduh File HTML</h3>
+          <p class="font-bold text-base text-[#495057] mb-5">
+            Silakan klik tombol <strong>Unduh / Ekspor</strong> pada panel editor di sebelah kanan untuk menyimpan file <strong>pemilah_sampah_sd1_terbaru.html</strong>.
+          </p>
+          <button onclick="closeModal()" class="btn-glossy bg-[#51cf66] text-white font-title font-bold text-xl px-8 py-2 rounded-full cursor-pointer">
+            Mengerti
+          </button>
+        `);
+      }
+    }
+
+    // =========================================================================
+    // 1. WEB AUDIO API + INDONESIAN VOICE GAME FEEDBACK
+    // =========================================================================
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function speakGameResponse(text) {
+      try {
+        if (!('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'id-ID';
+        utter.rate = 1.02;
+        utter.pitch = 1.15;
+        utter.volume = 1.0;
+        const voices = window.speechSynthesis.getVoices();
+        const idVoice = voices.find(v => v.lang && v.lang.toLowerCase().includes('id'));
+        if (idVoice) utter.voice = idVoice;
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        // Fallback silently if speech synthesis is unavailable
+      }
+    }
+
+    function playGameSfx(type) {
+      if (!state.soundEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        if (ctx) {
+          const now = ctx.currentTime;
+
+          if (type === 'correct') {
+            const notes = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+            notes.forEach((freq, idx) => {
+              const osc = ctx.createOscillator();
+              const osc2 = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = 'triangle';
+              osc2.type = 'sine';
+              osc.frequency.setValueAtTime(freq, now + idx * 0.075);
+              osc2.frequency.setValueAtTime(freq * 2, now + idx * 0.075);
+
+              gain.gain.setValueAtTime(0.001, now + idx * 0.075);
+              gain.gain.exponentialRampToValueAtTime(0.42, now + idx * 0.075 + 0.02);
+              gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.075 + 0.45);
+
+              osc.connect(gain);
+              osc2.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + idx * 0.075);
+              osc2.start(now + idx * 0.075);
+              osc.stop(now + idx * 0.075 + 0.48);
+              osc2.stop(now + idx * 0.075 + 0.48);
+            });
+            speakGameResponse('Hebat! Jawaban kamu benar!');
+          } else if (type === 'wrong') {
+            const notes = [311.13, 233.08];
+            notes.forEach((freq, idx) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+
+              gain.gain.setValueAtTime(0.001, now + idx * 0.16);
+              gain.gain.exponentialRampToValueAtTime(0.36, now + idx * 0.16 + 0.025);
+              gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.34);
+
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + idx * 0.16);
+              osc.stop(now + idx * 0.16 + 0.36);
+            });
+            speakGameResponse('Belum tepat, yuk coba sekali lagi!');
+          } else if (type === 'wrong_final') {
+            const notes = [261.63, 196.00];
+            notes.forEach((freq, idx) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(freq, now + idx * 0.18);
+
+              gain.gain.setValueAtTime(0.001, now + idx * 0.18);
+              gain.gain.exponentialRampToValueAtTime(0.32, now + idx * 0.18 + 0.025);
+              gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.18 + 0.38);
+
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(now + idx * 0.18);
+              osc.stop(now + idx * 0.18 + 0.4);
+            });
+            speakGameResponse('Perhatikan jawaban yang benar di bawah ini ya!');
+          }
+        }
+      } catch (e) {
+        // Ignore browser audio policy errors
+      }
+    }
+
+    // =========================================================================
+    // 2. 10 SORTING GAME ITEMS DATA & INTERLEAVED RANDOM SHUFFLER
+    // =========================================================================
+    const GAME_QUESTIONS = [
+      {
+        id: 1,
+        name: 'Kulit Pisang',
+        icon: 'kulit_pisang',
+        correctBin: 'organik',
+        correctLabel: 'Organik (Tong Hijau)',
+        hint: 'Kulit pisang berasal dari buah dan mudah membusuk. Pilih Tong Hijau (Sampah Organik)!',
+        explanation: 'Kulit pisang berasal dari tumbuhan (makhluk hidup) dan mudah terurai secara alami.'
+      },
+      {
+        id: 2,
+        name: 'Daun Kering',
+        icon: 'daun_kering',
+        correctBin: 'organik',
+        correctLabel: 'Organik (Tong Hijau)',
+        hint: 'Daun kering berasal dari pohon dan dapat menjadi kompos. Pilih Tong Hijau (Sampah Organik)!',
+        explanation: 'Daun kering berasal dari tumbuhan sehingga mudah terurai menjadi tanah subur.'
+      },
+      {
+        id: 3,
+        name: 'Sisa Makanan',
+        icon: 'sisa_makanan',
+        correctBin: 'organik',
+        correctLabel: 'Organik (Tong Hijau)',
+        hint: 'Sisa nasi dan lauk mudah membusuk secara alami. Pilih Tong Hijau (Sampah Organik)!',
+        explanation: 'Sisa makanan berasal dari makhluk hidup dan mudah terurai secara alami.'
+      },
+      {
+        id: 4,
+        name: 'Botol Plastik',
+        icon: 'botol_plastik',
+        correctBin: 'anorganik',
+        correctLabel: 'Anorganik (Tong Kuning)',
+        hint: 'Botol plastik sulit hancur di tanah dan bisa didaur ulang. Pilih Tong Kuning (Sampah Anorganik)!',
+        explanation: 'Botol plastik sulit terurai secara alami, tetapi bisa didaur ulang menjadi barang baru.'
+      },
+      {
+        id: 5,
+        name: 'Kaleng Minuman',
+        icon: 'kaleng',
+        correctBin: 'anorganik',
+        correctLabel: 'Anorganik (Tong Kuning)',
+        hint: 'Kaleng terbuat dari logam yang sulit terurai. Pilih Tong Kuning (Sampah Anorganik)!',
+        explanation: 'Kaleng minuman berbahan logam sehingga sulit terurai dan termasuk sampah anorganik.'
+      },
+      {
+        id: 6,
+        name: 'Kardus Bekas',
+        icon: 'kardus',
+        correctBin: 'anorganik',
+        correctLabel: 'Anorganik (Tong Kuning)',
+        hint: 'Kardus bekas dikumpulkan untuk didaur ulang. Pilih Tong Kuning (Sampah Anorganik)!',
+        explanation: 'Kardus bekas dapat dikumpulkan dan didaur ulang kembali menjadi kertas atau kardus baru.'
+      },
+      {
+        id: 7,
+        name: 'Botol Kaca',
+        icon: 'botol_kaca',
+        correctBin: 'anorganik',
+        correctLabel: 'Anorganik (Tong Kuning)',
+        hint: 'Botol kaca terbuat dari kaca yang tidak membusuk. Pilih Tong Kuning (Sampah Anorganik)!',
+        explanation: 'Botol kaca sulit terurai secara alami dan termasuk kelompok sampah anorganik.'
+      },
+      {
+        id: 8,
+        name: 'Baterai Bekas',
+        icon: 'baterai',
+        correctBin: 'b3',
+        correctLabel: 'B3 (Tong Merah)',
+        hint: 'Baterai bekas mengandung zat kimia berbahaya dan beracun. Pilih Tong Merah (Sampah B3)!',
+        explanation: 'Baterai bekas mengandung logam berat berbahaya dan beracun sehingga harus masuk Tong B3.'
+      },
+      {
+        id: 9,
+        name: 'Lampu Bekas',
+        icon: 'lampu',
+        correctBin: 'b3',
+        correctLabel: 'B3 (Tong Merah)',
+        hint: 'Lampu bekas mengandung bahan berbahaya jika pecah. Pilih Tong Merah (Sampah B3)!',
+        explanation: 'Lampu bekas mengandung zat berbahaya dan pecahan kaca sehingga perlu penanganan khusus di Tong B3.'
+      },
+      {
+        id: 10,
+        name: 'Kemasan Bahan Kimia',
+        icon: 'bahan_kimia',
+        correctBin: 'b3',
+        correctLabel: 'B3 (Tong Merah)',
+        hint: 'Kemasan bertanda tengkorak/bahaya mengandung racun. Pilih Tong Merah (Sampah B3)!',
+        explanation: 'Kemasan bekas bahan kimia mengandung zat beracun yang berbahaya bagi kesehatan dan lingkungan.'
+      }
+    ];
+
+    const BIN_LABELS = {
+      organik: 'Organik (Hijau)',
+      anorganik: 'Anorganik (Kuning)',
+      b3: 'B3 (Merah)'
+    };
+
+    function generateMixedQuestionOrder() {
+      const baseIds = GAME_QUESTIONS.map(q => q.id);
+      const binById = {};
+      GAME_QUESTIONS.forEach(q => { binById[q.id] = q.correctBin; });
+
+      for (let attempt = 0; attempt < 30; attempt++) {
+        const arr = baseIds.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = temp;
+        }
+        let hasLongRun = false;
+        for (let k = 0; k < arr.length - 2; k++) {
+          if (binById[arr[k]] === binById[arr[k + 1]] && binById[arr[k]] === binById[arr[k + 2]]) {
+            hasLongRun = true;
+            break;
+          }
+        }
+        if (!hasLongRun) return arr;
+      }
+      return [1, 4, 8, 2, 5, 9, 3, 6, 10, 7];
+    }
+
+    function getOrderedQuestions() {
+      const order = Array.isArray(state.questionOrder) && state.questionOrder.length === GAME_QUESTIONS.length
+        ? state.questionOrder
+        : generateMixedQuestionOrder();
+      return order.map(id => GAME_QUESTIONS.find(q => q.id === id) || GAME_QUESTIONS[0]);
+    }
+
+    // =========================================================================
+    // 3. APPLICATION STATE, PERSISTENCE & 2-ATTEMPT SCORING ENGINE
+    // =========================================================================
+    const STORAGE_KEY = 'sahabat_bumi_sd1_v5';
+
+    function getTodayID() {
+      try {
+        return new Date().toLocaleDateString('id-ID', {
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric'
+        });
+      } catch (e) {
+        return new Date().toISOString().slice(0, 10);
+      }
+    }
+
+    const defaultState = {
+      page: 1,
+      soundEnabled: true,
+      studentName: '',
+      studentClass: '',
+      dateCompleted: getTodayID(),
+      gameStarted: false,
+      currentQIndex: 0,
+      questionOrder: generateMixedQuestionOrder(),
+      records: {},
+      feedback: null,
+      shakingBin: null,
+      celebratingBin: null
+    };
+
+    let state = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          const validOrder = Array.isArray(parsed.questionOrder) && parsed.questionOrder.length === GAME_QUESTIONS.length
+            ? parsed.questionOrder
+            : generateMixedQuestionOrder();
+          const safeIndex = Math.max(0, Math.min(Number(parsed.currentQIndex) || 0, GAME_QUESTIONS.length - 1));
+          return {
+            ...defaultState,
+            ...parsed,
+            currentQIndex: safeIndex,
+            questionOrder: validOrder,
+            feedback: null,
+            shakingBin: null,
+            celebratingBin: null
+          };
+        }
+      } catch (e) {
+        // Fallback to defaultState if storage is blocked
+      }
+      return { ...defaultState, questionOrder: generateMixedQuestionOrder() };
+    }
+
+    function saveState() {
+      try {
+        const toSave = {
+          page: state.page,
+          soundEnabled: state.soundEnabled,
+          studentName: state.studentName,
+          studentClass: state.studentClass,
+          dateCompleted: state.dateCompleted,
+          gameStarted: state.gameStarted,
+          currentQIndex: state.currentQIndex,
+          questionOrder: state.questionOrder,
+          records: state.records
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function computeScoreStats() {
+      const totalSoal = GAME_QUESTIONS.length;
+      let correctFirstCount = 0;   // Coba 1: Benar (+10 poin)
+      let correctSecondCount = 0;  // Coba 1: Salah, Coba 2: Benar (+5 poin)
+      let wrongBothCount = 0;      // Coba 1: Salah, Coba 2: Salah (0 poin)
+      let totalPoints = 0;
+
+      GAME_QUESTIONS.forEach(q => {
+        const rec = state.records[q.id];
+        if (rec) {
+          if (rec.isFirstCorrect) {
+            correctFirstCount += 1;
+            totalPoints += 10;
+          } else if (rec.solved && rec.attempts === 2) {
+            correctSecondCount += 1;
+            totalPoints += 5;
+          } else if (rec.completed && !rec.solved) {
+            wrongBothCount += 1;
+          }
+        }
+      });
+
+      const nilaiAkhir = totalPoints;
+      const persentase = nilaiAkhir;
+
+      let titleMotivasi = 'Ayo Terus Belajar!';
+      let teksMotivasi = 'Jangan menyerah! Yuk, pelajari kembali jenis-jenis sampah agar semakin pintar!';
+
+      if (nilaiAkhir >= 90) {
+        titleMotivasi = 'Hebat Sekali!';
+        teksMotivasi = 'Kamu sudah sangat memahami cara memilah sampah dengan benar. Terus jaga lingkungan, ya!';
+      } else if (nilaiAkhir >= 75) {
+        titleMotivasi = 'Bagus Sekali!';
+        teksMotivasi = 'Kamu sudah memahami sebagian besar materi memilah sampah. Terus semangat belajar!';
+      } else if (nilaiAkhir >= 60) {
+        titleMotivasi = 'Semangat Belajar!';
+        teksMotivasi = 'Kamu sudah cukup baik! Yuk, baca kembali materi sampah organik, anorganik, dan B3!';
+      }
+
+      return {
+        totalSoal,
+        correctFirstCount,
+        correctSecondCount,
+        wrongBothCount,
+        nilaiAkhir,
+        persentase,
+        titleMotivasi,
+        teksMotivasi
+      };
+    }
+
+    // =========================================================================
+    // 4. NAVIGATION, STAGE SCALING & 2-ATTEMPT GAME INTERACTION HANDLERS
+    // =========================================================================
+    function scaleStage() {
+      const stage = document.getElementById('stage');
+      if (!stage) return;
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const scale = Math.min(vw / 1280, vh / 720);
+      stage.style.transform = `scale(${scale})`;
+    }
+
+    window.addEventListener('resize', scaleStage);
+    window.addEventListener('orientationchange', () => setTimeout(scaleStage, 120));
+
+    function showModal(htmlContent) {
+      const modal = document.getElementById('stage-modal');
+      const box = document.getElementById('stage-modal-content');
+      if (!modal || !box) return;
+      box.innerHTML = htmlContent;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('stage-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function spawnConfetti() {
+      const stage = document.getElementById('stage');
+      if (!stage) return;
+      const colors = ['#ffd43b', '#51cf66', '#4dabf7', '#ff6b6b', '#cc5de8', '#ff922b'];
+      for (let i = 0; i < 36; i++) {
+        const bit = document.createElement('div');
+        bit.className = 'confetti-bit';
+        bit.style.left = `${340 + Math.random() * 680}px`;
+        bit.style.top = `${110 + Math.random() * 80}px`;
+        bit.style.backgroundColor = colors[i % colors.length];
+        bit.style.animationDuration = `${1.05 + Math.random() * 0.7}s`;
+        stage.appendChild(bit);
+        setTimeout(() => {
+          if (bit.parentNode) bit.parentNode.removeChild(bit);
+        }, 1900);
+      }
+    }
+
+    function goToPage(pageNum) {
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      state.page = pageNum;
+      state.feedback = null;
+      state.shakingBin = null;
+      state.celebratingBin = null;
+      saveState();
+      render();
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      if (!state.soundEnabled && 'speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      saveState();
+      render();
+    }
+
+    function startGameWithStudent() {
+      const nameInput = document.getElementById('input-student-name');
+      const classInput = document.getElementById('input-student-class');
+      const nameVal = nameInput ? nameInput.value.trim() : '';
+      const classVal = classInput ? classInput.value.trim() : '';
+
+      if (!nameVal || !classVal) {
+        showModal(`
+          <div class="text-5xl mb-3">📝</div>
+          <h3 class="font-title font-bold text-2xl text-[#183153] mb-2">Isi Nama dan Kelas Dulu, Ya!</h3>
+          <p class="font-bold text-base text-[#495057] mb-5">
+            Tuliskan <strong>Nama Lengkap</strong> dan <strong>Kelas</strong> kamu sebelum mulai bermain memilah sampah!
+          </p>
+          <button onclick="closeModal()" class="btn-glossy bg-[#51cf66] text-white font-title font-bold text-xl px-8 py-2.5 rounded-full cursor-pointer">
+            Siap, Mengerti!
+          </button>
+        `);
+        return;
+      }
+
+      getAudioCtx();
+      state.studentName = nameVal;
+      state.studentClass = classVal;
+      state.dateCompleted = getTodayID();
+      state.gameStarted = true;
+      state.currentQIndex = 0;
+      state.questionOrder = generateMixedQuestionOrder();
+      state.records = {};
+      state.feedback = null;
+      saveState();
+      render();
+    }
+
+    function resetGame() {
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      state.gameStarted = false;
+      state.currentQIndex = 0;
+      state.questionOrder = generateMixedQuestionOrder();
+      state.records = {};
+      state.feedback = null;
+      state.shakingBin = null;
+      state.celebratingBin = null;
+      state.dateCompleted = getTodayID();
+      state.page = 9;
+      saveState();
+      render();
+    }
+
+    // Pemilihan jawaban dilakukan dengan klik/ketuk langsung pada tong sampah (maksimal 2x percobaan)
+    function handleBinSelect(binType) {
+      const orderedQuestions = getOrderedQuestions();
+      const q = orderedQuestions[state.currentQIndex];
+      if (!q) return;
+
+      const existing = state.records[q.id];
+      if (existing && existing.completed) return;
+      if (existing && existing.triedBins && existing.triedBins.includes(binType)) return;
+
+      const isCorrect = binType === q.correctBin;
+
+      if (!existing) {
+        state.records[q.id] = {
+          firstAnswer: binType,
+          secondAnswer: null,
+          finalAnswer: binType,
+          isFirstCorrect: isCorrect,
+          attempts: 1,
+          triedBins: [binType],
+          solved: isCorrect,
+          completed: isCorrect
+        };
+      } else {
+        existing.attempts = 2;
+        existing.secondAnswer = binType;
+        existing.finalAnswer = binType;
+        existing.triedBins.push(binType);
+        existing.solved = isCorrect;
+        existing.completed = true;
+      }
+
+      const currentRec = state.records[q.id];
+
+      if (isCorrect) {
+        playGameSfx('correct');
+        spawnConfetti();
+        state.celebratingBin = binType;
+        state.shakingBin = null;
+        state.feedback = { type: 'correct' };
+        saveState();
+        render();
+      } else if (currentRec.attempts === 1) {
+        playGameSfx('wrong');
+        state.shakingBin = binType;
+        state.celebratingBin = null;
+        state.feedback = { type: 'wrong_1' };
+        saveState();
+        render();
+        setTimeout(() => {
+          state.shakingBin = null;
+          const el = document.querySelector('.anim-shake');
+          if (el) el.classList.remove('anim-shake');
+        }, 520);
+      } else {
+        playGameSfx('wrong_final');
+        state.shakingBin = binType;
+        state.celebratingBin = null;
+        state.feedback = { type: 'wrong_2' };
+        saveState();
+        render();
+        setTimeout(() => {
+          state.shakingBin = null;
+          const el = document.querySelector('.anim-shake');
+          if (el) el.classList.remove('anim-shake');
+        }, 520);
+      }
+    }
+
+    function advanceGameQuestion() {
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+      if (state.currentQIndex < GAME_QUESTIONS.length - 1) {
+        state.currentQIndex += 1;
+        state.feedback = null;
+        state.shakingBin = null;
+        state.celebratingBin = null;
+        saveState();
+        render();
+      } else {
+        state.dateCompleted = getTodayID();
+        goToPage(10);
+      }
+    }
+
+    // =========================================================================
+    // 5. HIGH-DETAIL 2D STORYBOOK VECTOR ILLUSTRATIONS & SLIDE TEMPLATES
+    // =========================================================================
+    const ART = {
+      topNavButtons({ home = true, back = false, backTarget = 1, next = false, nextTarget = 2, sound = false, download = false }) {
+        return `
+          <div class="absolute top-4 left-5 flex items-center gap-3 z-30">
+            ${home ? `
+              <button onclick="goToPage(2)" title="Menu Utama" class="btn-circle-blue cursor-pointer">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/>
+                </svg>
+              </button>
+            ` : ''}
+            ${back ? `
+              <button onclick="goToPage(${backTarget})" title="Kembali" class="btn-circle-blue cursor-pointer">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+              </button>
+            ` : ''}
+            ${download ? `
+              <button onclick="downloadHtmlFile()" title="Unduh File HTML Offline" class="btn-glossy bg-gradient-to-b from-[#4dabf7] to-[#1c7ed6] text-white font-title font-bold text-[15px] px-4 py-2 rounded-full flex items-center gap-2 cursor-pointer">
+                <span>💾</span>
+                <span>Unduh HTML</span>
+              </button>
+            ` : ''}
+          </div>
+          <div class="absolute top-4 right-5 flex items-center gap-3 z-30">
+            ${sound ? `
+              <button onclick="toggleSound()" title="${state.soundEnabled ? 'Suara Permainan Aktif' : 'Suara Permainan Mati'}" class="btn-circle-blue cursor-pointer">
+                ${state.soundEnabled ? `
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                  </svg>
+                ` : `
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+                  </svg>
+                `}
+              </button>
+            ` : ''}
+            ${next ? `
+              <button onclick="goToPage(${nextTarget})" title="Lanjut" class="btn-circle-blue cursor-pointer">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+            ` : ''}
+          </div>
+        `;
+      },
+
+      woodBanner(titleHtml, subHtml = '', widthClass = 'w-[760px]') {
+        return `
+          <div class="relative flex flex-col items-center z-20 ${widthClass} mx-auto">
+            <svg class="w-16 h-16 absolute -left-8 top-3 pointer-events-none" viewBox="0 0 64 64">
+              <path d="M56 34 C34 10, 10 18, 8 34 C24 44, 42 44, 56 34 Z" fill="#51cf66" stroke="#1b4332" stroke-width="3"/>
+              <path d="M54 34 L16 32" stroke="#1b4332" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M54 44 C36 32, 16 42, 16 54 C30 58, 44 54, 54 44 Z" fill="#2fb344" stroke="#1b4332" stroke-width="3"/>
+            </svg>
+            <svg class="w-16 h-16 absolute -right-8 top-3 pointer-events-none transform scale-x-[-1]" viewBox="0 0 64 64">
+              <path d="M56 34 C34 10, 10 18, 8 34 C24 44, 42 44, 56 34 Z" fill="#51cf66" stroke="#1b4332" stroke-width="3"/>
+              <path d="M54 34 L16 32" stroke="#1b4332" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M54 44 C36 32, 16 42, 16 54 C30 58, 44 54, 54 44 Z" fill="#2fb344" stroke="#1b4332" stroke-width="3"/>
+            </svg>
+            <div class="wood-plank rounded-[30px] px-8 py-2.5 w-full text-center relative">
+              <span class="w-4 h-4 rounded-full bg-[#ffd43b] border-2 border-[#4a2308] absolute left-4 top-3"></span>
+              <span class="w-4 h-4 rounded-full bg-[#ffd43b] border-2 border-[#4a2308] absolute right-4 top-3"></span>
+              ${titleHtml}
+            </div>
+            ${subHtml}
+          </div>
+        `;
+      },
+
+      boy(pose = 'cheer', sizeClass = 'w-[250px]') {
+        const uid = 'boy_' + Math.random().toString(36).slice(2, 7);
+        const leftArm = pose === 'point'
+          ? `<g>
+               <path d="M74 176 L32 132 L20 144 L64 190 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <path d="M90 162 L62 146 L48 164 L76 186 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <path d="M62 146 L48 164" stroke="#ced4da" stroke-width="2.5"/>
+               <circle cx="24" cy="136" r="14" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+               <path d="M18 131 L28 131 M17 137 L27 137" stroke="#2d160c" stroke-width="2.5" stroke-linecap="round"/>
+             </g>`
+          : `<g>
+               <path d="M72 172 L36 112 L18 124 L58 184 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <path d="M92 162 L62 142 L46 162 L76 186 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <path d="M61 144 L47 161" stroke="#dee2e6" stroke-width="2.5"/>
+               <g transform="translate(22, 108) rotate(-18)">
+                 <rect x="-16" y="-15" width="32" height="29" rx="13" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+                 <path d="M-11 -4 Q-4 -10 3 -4 M-11 3 Q-4 -2 3 3 M-9 9 Q-3 5 3 9" fill="none" stroke="#2d160c" stroke-width="2.5" stroke-linecap="round"/>
+                 <path d="M3 -8 Q12 -6 10 4 Q8 10 0 8" fill="none" stroke="#2d160c" stroke-width="2.5" stroke-linecap="round"/>
+               </g>
+             </g>`;
+
+        return `
+          <svg class="${sizeClass} drop-shadow-md pointer-events-none" viewBox="0 0 275 350">
+            <defs>
+              <radialGradient id="${uid}_blush" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.72"/>
+                <stop offset="65%" stop-color="#ff8787" stop-opacity="0.32"/>
+                <stop offset="100%" stop-color="#ff8787" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="${uid}_hair" x1="0" y1="0" x2="0.2" y2="1">
+                <stop offset="0%" stop-color="#8b4720"/>
+                <stop offset="55%" stop-color="#6b3314"/>
+                <stop offset="100%" stop-color="#4a200a"/>
+              </linearGradient>
+              <linearGradient id="${uid}_bag" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#339af0"/>
+                <stop offset="100%" stop-color="#1864ab"/>
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="138" cy="336" rx="90" ry="11" fill="rgba(20,55,20,0.26)"/>
+
+            <!-- Blue School Backpack -->
+            <path d="M56 158 Q40 158 38 176 L34 238 Q34 256 54 258 L98 258 L98 158 Z" fill="url(#${uid}_bag)" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M52 176 L92 176 L92 246 L52 246 Q44 246 44 236 L46 184 Q46 176 52 176 Z" fill="#228be6" stroke="#2d160c" stroke-width="2.5"/>
+            <rect x="28" y="198" width="20" height="42" rx="7" fill="#339af0" stroke="#2d160c" stroke-width="3"/>
+            <path d="M28 206 Q38 212 48 206" fill="none" stroke="#2d160c" stroke-width="2.5"/>
+            <path d="M174 166 Q188 168 188 184 L186 236 Q186 248 174 248 Z" fill="#1c7ed6" stroke="#2d160c" stroke-width="3"/>
+
+            <!-- Legs & Socks -->
+            <path d="M84 256 L112 260 L96 306 L68 300 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M150 260 L178 256 L194 300 L166 306 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M72 284 L102 289 L96 308 L66 302 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M160 289 L190 284 L196 302 L166 308 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+
+            <!-- Black School Shoes -->
+            <path d="M46 314 Q46 298 76 298 L98 300 Q104 310 100 328 L46 326 Z" fill="#343a40" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M64 299 L78 312" stroke="#2d160c" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M46 320 L100 322" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M164 300 L188 298 Q222 298 224 316 L224 326 L164 328 Q160 312 164 300 Z" fill="#343a40" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M184 299 L196 312" stroke="#2d160c" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M164 322 L224 320" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+
+            <!-- Red SD Shorts & Belt -->
+            <path d="M84 218 L178 218 L194 268 L138 272 L131 250 L124 272 L68 268 Z" fill="#e62e2e" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M131 226 L131 250" stroke="#9e1c1c" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M70 262 L124 265 M138 265 L192 262" stroke="#9e1c1c" stroke-width="2" stroke-linecap="round"/>
+            <path d="M84 212 Q131 218 178 212 L179 223 Q131 229 83 223 Z" fill="#2b2d42" stroke="#2d160c" stroke-width="3"/>
+            <rect x="121" y="212" width="20" height="14" rx="3" fill="#e9ecef" stroke="#2d160c" stroke-width="2.8"/>
+            <rect x="126" y="216" width="10" height="6" rx="1" fill="#495057"/>
+
+            <!-- White Shirt & Red Tie -->
+            <path d="M86 158 L176 158 L180 214 Q131 220 82 214 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <polygon points="125,166 137,166 142,204 131,215 120,204" fill="#e62e2e" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M123 162 L139 162 L137 171 L125 171 Z" fill="#ff4d4d" stroke="#2d160c" stroke-width="2.8" stroke-linejoin="round"/>
+            <polygon points="108,158 131,170 118,180" fill="#ffffff" stroke="#2d160c" stroke-width="2.8" stroke-linejoin="round"/>
+            <polygon points="154,158 131,170 144,180" fill="#ffffff" stroke="#2d160c" stroke-width="2.8" stroke-linejoin="round"/>
+
+            <!-- Backpack Shoulder Straps -->
+            <path d="M92 158 Q80 186 86 215 L98 216 Q93 186 103 158 Z" fill="#228be6" stroke="#2d160c" stroke-width="3"/>
+            <rect x="83" y="192" width="14" height="7" rx="2" fill="#74c0fc" stroke="#2d160c" stroke-width="2"/>
+            <path d="M170 158 Q182 186 176 215 L164 216 Q169 186 159 158 Z" fill="#228be6" stroke="#2d160c" stroke-width="3"/>
+            <rect x="165" y="192" width="14" height="7" rx="2" fill="#74c0fc" stroke="#2d160c" stroke-width="2"/>
+
+            ${leftArm}
+
+            <!-- Right Arm -->
+            <g>
+              <path d="M172 162 L196 178 L182 196 L166 182 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M184 192 L202 184 L196 208 L174 206 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+              <g transform="translate(186, 184) rotate(12)">
+                <rect x="-14" y="-14" width="28" height="26" rx="11" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+                <path d="M-9 -4 Q-2 -9 4 -4 M-9 3 Q-2 -2 4 3 M-7 9 Q-1 5 4 9" fill="none" stroke="#2d160c" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </g>
+
+            <!-- Head Group -->
+            <g transform="rotate(-3.5 134 102)">
+              <circle cx="72" cy="112" r="14" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+              <path d="M70 107 Q66 112 71 117" fill="none" stroke="#d99b78" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="196" cy="112" r="14" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+              <path d="M198 107 Q202 112 197 117" fill="none" stroke="#d99b78" stroke-width="2.5" stroke-linecap="round"/>
+
+              <path d="M76 96 C76 52, 102 36, 134 36 C166 36, 192 52, 192 96 C194 128, 174 162, 134 162 C94 162, 74 128, 76 96 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+              <path d="M84 72 Q108 87 134 86 Q160 87 184 74 L182 58 L86 58 Z" fill="#eab394" opacity="0.48"/>
+
+              <!-- Neat, Smooth & Voluminous Chibi Brown Hair -->
+              <path d="M78 104
+                       C69 84, 71 54, 88 34
+                       Q82 26, 89 22
+                       Q98 25, 104 30
+                       Q120 22, 138 22
+                       Q156 17, 174 12
+                       Q168 24, 161 29
+                       Q182 29, 196 40
+                       Q185 45, 178 46
+                       C195 62, 198 84, 190 104
+                       L186 86
+                       Q180 72, 172 67
+                       Q172 78, 164 82
+                       Q158 72, 152 65
+                       Q150 77, 142 82
+                       Q136 70, 130 63
+                       Q126 77, 116 82
+                       Q112 70, 107 64
+                       Q102 76, 93 81
+                       Q90 72, 87 67
+                       Q81 76, 80 96
+                       Z"
+                    fill="url(#${uid}_hair)" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+              <path d="M98 44 Q134 30 166 42" fill="none" stroke="#a65b30" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+              <path d="M107 58 L107 64 M130 57 L130 63 M152 58 L152 65" fill="none" stroke="#4a200a" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+              <!-- Eyebrows -->
+              <path d="M94 86 Q106 79 118 85" fill="none" stroke="#4a2308" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M150 85 Q162 79 174 86" fill="none" stroke="#4a2308" stroke-width="3.8" stroke-linecap="round"/>
+
+              <!-- Eyes -->
+              <ellipse cx="107" cy="107" rx="12" ry="14" fill="#2b160c"/>
+              <path d="M98 113 Q107 121 116 113" fill="none" stroke="#7a3e19" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="102" cy="101" r="4.8" fill="#ffffff"/>
+              <circle cx="112" cy="112" r="2.2" fill="#ffffff"/>
+
+              <ellipse cx="161" cy="107" rx="12" ry="14" fill="#2b160c"/>
+              <path d="M152 113 Q161 121 170 113" fill="none" stroke="#7a3e19" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="156" cy="101" r="4.8" fill="#ffffff"/>
+              <circle cx="166" cy="112" r="2.2" fill="#ffffff"/>
+
+              <!-- Rosy Cheeks -->
+              <ellipse cx="90" cy="123" rx="13" ry="8" fill="url(#${uid}_blush)"/>
+              <ellipse cx="178" cy="123" rx="13" ry="8" fill="url(#${uid}_blush)"/>
+
+              <!-- Nose & Mouth -->
+              <path d="M132 116 Q135 119 138 116" fill="none" stroke="#b57452" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M115 125 Q134 128 153 125 C153 148, 143 154, 134 154 C125 154, 115 148, 115 125 Z" fill="#9e1c24" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M121 142 Q134 134 147 142 C144 151, 138 153, 134 153 C130 153, 124 151, 121 142 Z" fill="#ff6b81"/>
+            </g>
+          </svg>
+        `;
+      },
+
+      girl(pose = 'wave', sizeClass = 'w-[250px]') {
+        const uid = 'girl_' + Math.random().toString(36).slice(2, 7);
+        const rightArm = pose === 'trashbag'
+          ? `<g>
+               <path d="M178 172 L212 204 L198 218 L168 190 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <circle cx="206" cy="214" r="13" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+               <path d="M196 218 L216 218 L212 230 C236 236, 246 280, 228 302 C214 316, 184 316, 172 300 C156 278, 168 238, 198 230 Z" fill="#343a40" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+             </g>`
+          : `<g>
+               <path d="M176 172 L226 142 L236 160 L186 194 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+               <path d="M222 145 L232 162" stroke="#dee2e6" stroke-width="2.5"/>
+               <g transform="translate(238, 144) rotate(-18)">
+                 <path d="M-12 6 C-16 -2, -16 -12, -10 -14 C-6 -15, -4 -8, -4 -4 C-4 -12, 0 -20, 5 -20 C9 -20, 9 -10, 7 -4 C10 -12, 16 -18, 20 -15 C23 -12, 18 -3, 14 2 C19 -3, 26 -6, 28 -2 C30 2, 22 8, 16 10 C21 9, 27 10, 27 14 C27 18, 18 19, 12 18 C6 21, -6 20, -10 14 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.2" stroke-linejoin="round"/>
+               </g>
+             </g>`;
+
+        return `
+          <svg class="${sizeClass} drop-shadow-md pointer-events-none" viewBox="0 0 275 350">
+            <defs>
+              <radialGradient id="${uid}_blush" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.72"/>
+                <stop offset="65%" stop-color="#ff8787" stop-opacity="0.32"/>
+                <stop offset="100%" stop-color="#ff8787" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="${uid}_hijab" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="68%" stop-color="#f8fafc"/>
+                <stop offset="100%" stop-color="#dde5f0"/>
+              </linearGradient>
+              <linearGradient id="${uid}_hijab_drape" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f1f5f9"/>
+                <stop offset="100%" stop-color="#cfd9e6"/>
+              </linearGradient>
+              <linearGradient id="${uid}_pinkbag" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff85b3"/>
+                <stop offset="100%" stop-color="#e64980"/>
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="136" cy="336" rx="84" ry="11" fill="rgba(20,55,20,0.26)"/>
+
+            <!-- Pink School Backpack -->
+            <path d="M168 164 L208 164 Q222 164 224 180 L226 238 Q226 254 208 256 L168 256 Z" fill="url(#${uid}_pinkbag)" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <rect x="206" y="196" width="22" height="40" rx="7" fill="#f783ac" stroke="#2d160c" stroke-width="3"/>
+            <path d="M206 205 Q217 211 228 205" fill="none" stroke="#2d160c" stroke-width="2.5"/>
+            <path d="M88 172 Q76 174 76 188 L78 236 Q78 248 90 248 Z" fill="#f06595" stroke="#2d160c" stroke-width="3"/>
+
+            <!-- Legs & Mary-Jane School Shoes -->
+            <rect x="102" y="262" width="23" height="44" rx="8" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+            <rect x="101" y="286" width="25" height="20" rx="4" fill="#ffffff" stroke="#2d160c" stroke-width="3"/>
+            <path d="M152 260 L174 256 L184 298 L162 302 Z" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M158 282 L180 278 L184 298 L162 302 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+
+            <path d="M82 314 Q82 298 112 298 L128 298 Q134 308 130 326 L82 326 Z" fill="#343a40" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M98 299 L114 312" stroke="#2d160c" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M82 320 L130 320" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M156 302 Q156 290 182 288 L196 290 Q204 302 198 322 L156 322 Z" fill="#343a40" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M168 291 L182 304" stroke="#2d160c" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M156 316 L198 316" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+
+            <!-- Red Pleated Skirt & Belt -->
+            <path d="M90 218 L182 218 L204 278 Q136 286 68 278 Z" fill="#e62e2e" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <line x1="106" y1="222" x2="94" y2="280" stroke="#9e1c1c" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="124" y1="222" x2="118" y2="281" stroke="#9e1c1c" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="144" y1="222" x2="148" y2="281" stroke="#9e1c1c" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="164" y1="222" x2="176" y2="280" stroke="#9e1c1c" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M90 212 Q136 218 182 212 L183 222 Q136 228 89 222 Z" fill="#2b2d42" stroke="#2d160c" stroke-width="2.8"/>
+            <rect x="128" y="212" width="18" height="12" rx="2.5" fill="#e9ecef" stroke="#2d160c" stroke-width="2.5"/>
+
+            <!-- White Shirt & Red Tie -->
+            <path d="M90 164 L182 164 L184 214 Q136 220 88 214 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+            <polygon points="131,170 141,170 145,204 136,213 127,204" fill="#e62e2e" stroke="#2d160c" stroke-width="2.8" stroke-linejoin="round"/>
+            <path d="M129 166 L143 166 L141 174 L131 174 Z" fill="#ff4d4d" stroke="#2d160c" stroke-width="2.5"/>
+
+            <!-- Pink Backpack Straps -->
+            <path d="M96 164 Q86 190 92 215 L103 215 Q99 190 107 164 Z" fill="#f06595" stroke="#2d160c" stroke-width="2.8"/>
+            <rect x="89" y="192" width="13" height="6" rx="2" fill="#ffadd2" stroke="#2d160c" stroke-width="2"/>
+            <path d="M176 164 Q186 190 180 215 L169 215 Q173 190 165 164 Z" fill="#f06595" stroke="#2d160c" stroke-width="2.8"/>
+            <rect x="170" y="192" width="13" height="6" rx="2" fill="#ffadd2" stroke="#2d160c" stroke-width="2"/>
+
+            <!-- Left Arm -->
+            <g>
+              <path d="M92 172 L64 196 L84 214 L100 196 Z" fill="#ffffff" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+              <g transform="translate(82, 186) rotate(-12)">
+                <rect x="-13" y="-13" width="26" height="25" rx="11" fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5"/>
+                <path d="M-4 -4 Q3 -9 9 -4 M-4 3 Q3 -2 9 3 M-4 9 Q2 5 8 9" fill="none" stroke="#2d160c" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+
+            ${rightArm}
+
+            <!-- Graceful Draped School Hijab -->
+            <g transform="rotate(2 136 104)">
+              <path d="M84 152 Q76 168 92 176 Q116 188 136 190 Q156 188 180 176 Q196 168 188 152 Z" fill="url(#${uid}_hijab_drape)" stroke="#2d160c" stroke-width="3.3" stroke-linejoin="round"/>
+              <path d="M136 19
+                       C94 19, 68 50, 65 98
+                       C63 128, 66 150, 82 162
+                       Q108 178 136 180
+                       Q164 178 190 162
+                       C206 150, 209 128, 207 98
+                       C204 50, 178 19, 136 19 Z"
+                    fill="url(#${uid}_hijab)" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M76 146 Q106 168 136 170 Q166 168 196 146" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+              <path d="M88 164 Q112 179 136 181 Q160 179 184 164" fill="none" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M73 116 Q72 136 82 148" fill="none" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M199 116 Q200 136 190 148" fill="none" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round"/>
+
+              <!-- Red Inner Cap (Ciput) -->
+              <path d="M98 56 Q136 33 174 56 L170 69 Q136 51 102 69 Z" fill="#dc2626" stroke="#2d160c" stroke-width="2.8" stroke-linejoin="round"/>
+
+              <!-- Face Opening -->
+              <path d="M82 96
+                       C82 62, 106 51, 136 51
+                       C166 51, 190 62, 190 96
+                       C191 126, 172 157, 136 158
+                       C100 157, 81 126, 82 96 Z"
+                    fill="#ffd6bd" stroke="#2d160c" stroke-width="3.5" stroke-linejoin="round"/>
+
+              <!-- Eyebrows -->
+              <path d="M100 86 Q111 80 122 85" fill="none" stroke="#4a2308" stroke-width="3.2" stroke-linecap="round"/>
+              <path d="M150 85 Q161 80 172 86" fill="none" stroke="#4a2308" stroke-width="3.2" stroke-linecap="round"/>
+
+              <!-- Eyes -->
+              <ellipse cx="111" cy="107" rx="11.5" ry="13.5" fill="#2b160c"/>
+              <path d="M103 113 Q111 120 119 113" fill="none" stroke="#7a3e19" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="107" cy="101" r="4.5" fill="#ffffff"/>
+              <circle cx="115" cy="112" r="2" fill="#ffffff"/>
+              <path d="M98 99 L104 102 M97 105 L103 106" stroke="#2d160c" stroke-width="2.5" stroke-linecap="round"/>
+
+              <ellipse cx="161" cy="107" rx="11.5" ry="13.5" fill="#2b160c"/>
+              <path d="M153 113 Q161 120 169 113" fill="none" stroke="#7a3e19" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="157" cy="101" r="4.5" fill="#ffffff"/>
+              <circle cx="165" cy="112" r="2" fill="#ffffff"/>
+              <path d="M174 99 L168 102 M175 105 L169 106" stroke="#2d160c" stroke-width="2.5" stroke-linecap="round"/>
+
+              <!-- Rosy Cheeks -->
+              <ellipse cx="96" cy="122" rx="12" ry="7.5" fill="url(#${uid}_blush)"/>
+              <ellipse cx="176" cy="122" rx="12" ry="7.5" fill="url(#${uid}_blush)"/>
+
+              <!-- Nose & Mouth -->
+              <path d="M134 115 Q136 118 139 115" fill="none" stroke="#b57452" stroke-width="2.3" stroke-linecap="round"/>
+              <path d="M119 124 Q136 127 153 124 C153 145, 144 151, 136 151 C128 151, 119 145, 119 124 Z" fill="#9e1c24" stroke="#2d160c" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M124 140 Q136 132 148 140 C145 148, 140 150, 136 150 C132 150, 127 148, 124 140 Z" fill="#ff6b81"/>
+            </g>
+          </svg>
+        `;
+      },
+
+      earth(sizeClass = 'w-[220px]') {
+        return `
+          <svg class="${sizeClass} drop-shadow-md pointer-events-none" viewBox="0 0 220 220">
+            <ellipse cx="110" cy="204" rx="70" ry="10" fill="rgba(20,55,20,0.24)"/>
+            <circle cx="110" cy="108" r="84" fill="#339af0" stroke="#183153" stroke-width="4"/>
+            <path d="M56 76 C74 58, 102 64, 104 86 C106 106, 84 118, 76 136 C68 152, 46 144, 44 122 C42 104, 44 88, 56 76 Z" fill="#51cf66" stroke="#1b4332" stroke-width="3"/>
+            <path d="M132 58 C156 54, 178 76, 174 102 C170 124, 152 132, 142 148 C134 160, 118 150, 122 130 C126 112, 116 94, 122 76 C125 66, 126 60, 132 58 Z" fill="#51cf66" stroke="#1b4332" stroke-width="3"/>
+            <path d="M68 48 A68 68 0 0 1 132 38" fill="none" stroke="#a5d8ff" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="88" cy="106" r="7" fill="#183153"/>
+            <circle cx="86" cy="103" r="2.5" fill="#ffffff"/>
+            <circle cx="132" cy="106" r="7" fill="#183153"/>
+            <circle cx="130" cy="103" r="2.5" fill="#ffffff"/>
+            <ellipse cx="74" cy="118" rx="9" ry="5" fill="#ff8787" opacity="0.65"/>
+            <ellipse cx="146" cy="118" rx="9" ry="5" fill="#ff8787" opacity="0.65"/>
+            <path d="M96 122 Q110 138 124 122" fill="none" stroke="#183153" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        `;
+      },
+
+      trashBin(type, options = {}) {
+        const { widthClass = 'w-[185px]', openTop = false, subText = '' } = options;
+        const themes = {
+          organik: {
+            body: '#2fb344',
+            dark: '#1b6e28',
+            light: '#69db7c',
+            title: 'Sampah Organik',
+            symbol: `<path d="M100 108 C76 116, 68 142, 82 158 C98 164, 124 148, 126 114 C116 110, 108 106, 100 108 Z" fill="#ffffff"/><path d="M80 162 L116 120" stroke="#2fb344" stroke-width="4.5" stroke-linecap="round"/>`
+          },
+          anorganik: {
+            body: '#fcc419',
+            dark: '#d97706',
+            light: '#ffe066',
+            title: 'Sampah Anorganik',
+            symbol: `<g fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M100 108 L118 136 L82 136 Z"/>
+              <path d="M94 112 L100 105 L106 112"/>
+              <path d="M119 128 L120 138 L110 138"/>
+              <path d="M89 138 L80 138 L82 128"/>
+            </g>`
+          },
+          b3: {
+            body: '#f03e3e',
+            dark: '#a61e1e',
+            light: '#ff8787',
+            title: 'Sampah B3',
+            symbol: `<polygon points="100,104 128,154 72,154" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+              <rect x="97" y="118" width="6" height="20" rx="3" fill="#f03e3e"/>
+              <circle cx="100" cy="146" r="3.5" fill="#f03e3e"/>`
+          }
+        };
+        const t = themes[type] || themes.organik;
+
+        return `
+          <svg class="${widthClass} h-auto drop-shadow-md pointer-events-none" viewBox="0 0 200 245">
+            <ellipse cx="100" cy="234" rx="72" ry="9" fill="rgba(20,55,20,0.28)"/>
+            <path d="M26 68 L174 68 L162 216 Q160 228 146 228 L54 228 Q40 228 38 216 Z" fill="${t.body}" stroke="#2d1b14" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M38 78 L46 214" stroke="${t.light}" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+            <path d="M164 78 L154 218 L142 224 L152 78 Z" fill="${t.dark}" opacity="0.32"/>
+            ${openTop ? `
+              <rect x="18" y="46" width="164" height="24" rx="10" fill="${t.body}" stroke="#2d1b14" stroke-width="4"/>
+              <ellipse cx="100" cy="54" rx="64" ry="9" fill="#2d1b14"/>
+            ` : `
+              <path d="M26 48 Q30 30 50 30 L150 30 Q170 30 174 48 Z" fill="${t.body}" stroke="#2d1b14" stroke-width="4"/>
+              <rect x="16" y="48" width="168" height="22" rx="9" fill="${t.light}" stroke="#2d1b14" stroke-width="4"/>
+              <rect x="64" y="42" width="72" height="10" rx="5" fill="${t.dark}"/>
+            `}
+            ${t.symbol}
+            <text x="100" y="180" text-anchor="middle" fill="#ffffff" font-family="Fredoka, sans-serif" font-weight="700" font-size="18" stroke="#2d1b14" stroke-width="3" paint-order="stroke">${t.title}</text>
+            ${subText ? `<text x="100" y="201" text-anchor="middle" fill="#fff9db" font-family="Nunito, sans-serif" font-weight="800" font-size="11.5">${subText}</text>` : ''}
+          </svg>
+        `;
+      },
+
+      item(iconName, sizeClass = 'w-16 h-16') {
+        const icons = {
+          kulit_pisang: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <ellipse cx="60" cy="108" rx="34" ry="6" fill="rgba(0,0,0,0.14)"/>
+            <path d="M54 22 L66 22 L65 36 C82 54, 98 68, 108 74 C98 84, 78 78, 62 56 C62 76, 56 96, 42 104 C32 96, 36 74, 52 54 C36 74, 18 82, 10 72 C20 62, 38 48, 54 36 Z" fill="#ffd43b" stroke="#5c3c00" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M56 36 C48 56, 38 78, 38 98" fill="none" stroke="#f59f00" stroke-width="3"/>
+            <path d="M62 36 C74 52, 88 64, 102 72" fill="none" stroke="#f59f00" stroke-width="3"/>
+            <rect x="54" y="16" width="12" height="8" rx="3" fill="#5c3c00"/>
+          </svg>`,
+
+          daun_kering: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M60 14 C86 30, 102 58, 86 86 C74 100, 46 100, 34 86 C18 58, 34 30, 60 14 Z" fill="#d97706" stroke="#4a2308" stroke-width="3"/>
+            <path d="M60 22 L60 108" stroke="#4a2308" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M60 44 L78 34 M60 62 L82 52 M60 78 L76 70 M60 48 L42 38 M60 66 L38 56 M60 82 L44 74" stroke="#7c2d12" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>`,
+
+          sisa_buah: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M36 22 Q60 32 84 22 Q78 38 66 42 L66 78 Q78 82 84 98 Q60 88 36 98 Q42 82 54 78 L54 42 Q42 38 36 22 Z" fill="#fff3bf" stroke="#5c3c00" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M34 22 Q60 12 86 22 Q82 30 60 28 Q38 30 34 22 Z" fill="#e03131" stroke="#5c3c00" stroke-width="2.5"/>
+            <path d="M34 98 Q60 108 86 98 Q82 90 60 92 Q38 90 34 98 Z" fill="#e03131" stroke="#5c3c00" stroke-width="2.5"/>
+            <ellipse cx="57" cy="58" rx="2.5" ry="4" fill="#4a2308"/>
+            <ellipse cx="64" cy="64" rx="2.5" ry="4" fill="#4a2308"/>
+            <path d="M60 16 L64 8" stroke="#4a2308" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+
+          sisa_makanan: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <ellipse cx="60" cy="68" rx="44" ry="18" fill="#ffffff" stroke="#1864ab" stroke-width="3"/>
+            <path d="M18 68 C22 98, 98 98, 102 68 Z" fill="#4dabf7" stroke="#1864ab" stroke-width="3"/>
+            <path d="M28 66 C34 46, 62 46, 68 66 Z" fill="#fff9db" stroke="#adb5bd" stroke-width="2"/>
+            <circle cx="76" cy="62" r="10" fill="#ff922b" stroke="#7c2d12" stroke-width="2"/>
+            <circle cx="56" cy="62" r="7" fill="#51cf66" stroke="#1b4332" stroke-width="2"/>
+          </svg>`,
+
+          sisa_sayuran: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M28 66 C22 44, 42 28, 60 36 C78 26, 98 44, 90 68 C78 78, 42 78, 28 66 Z" fill="#51cf66" stroke="#1b4332" stroke-width="3"/>
+            <path d="M34 86 L92 64 L96 78 L36 96 Z" fill="#ff922b" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M92 68 L106 60 M94 74 L108 74" stroke="#2fb344" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+
+          kertas: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <polygon points="44,22 76,20 96,42 94,78 70,98 36,94 22,68 28,38" fill="#f8f9fa" stroke="#495057" stroke-width="3" stroke-linejoin="round"/>
+            <polyline points="44,22 54,48 76,20" fill="none" stroke="#adb5bd" stroke-width="2.5"/>
+            <polyline points="28,38 54,48 36,94" fill="none" stroke="#adb5bd" stroke-width="2.5"/>
+            <polyline points="54,48 80,64 70,98" fill="none" stroke="#adb5bd" stroke-width="2.5"/>
+            <line x1="80" y1="64" x2="96" y2="42" stroke="#adb5bd" stroke-width="2.5"/>
+          </svg>`,
+
+          botol_plastik: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="49" y="12" width="22" height="10" rx="3" fill="#1c7ed6" stroke="#183153" stroke-width="2.5"/>
+            <path d="M46 22 L74 22 L82 40 L82 98 Q82 106 72 106 L48 106 Q38 106 38 98 L38 40 Z" fill="#a5d8ff" stroke="#1864ab" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="39" y="54" width="42" height="22" fill="#339af0" opacity="0.75"/>
+            <line x1="46" y1="38" x2="46" y2="96" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>`,
+
+          kaleng: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="34" y="24" width="52" height="74" rx="10" fill="#f03e3e" stroke="#2d1b14" stroke-width="3"/>
+            <ellipse cx="60" cy="24" rx="26" ry="7" fill="#dee2e6" stroke="#2d1b14" stroke-width="2.5"/>
+            <path d="M35 50 Q60 66 85 50 L85 68 Q60 84 35 68 Z" fill="#ffffff"/>
+            <line x1="42" y1="34" x2="42" y2="90" stroke="#ff8787" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+
+          kardus: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <polygon points="24,46 60,32 96,46 96,92 60,106 24,92" fill="#d99b52" stroke="#4a2308" stroke-width="3" stroke-linejoin="round"/>
+            <polygon points="24,46 60,60 96,46 60,32" fill="#f0be7a" stroke="#4a2308" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="60" y1="60" x2="60" y2="106" stroke="#4a2308" stroke-width="3"/>
+            <polygon points="24,46 12,34 46,22 60,32" fill="#e6aa60" stroke="#4a2308" stroke-width="2.5" stroke-linejoin="round"/>
+            <polygon points="96,46 108,34 74,22 60,32" fill="#e6aa60" stroke="#4a2308" stroke-width="2.5" stroke-linejoin="round"/>
+          </svg>`,
+
+          botol_kaca: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="52" y="12" width="16" height="8" rx="2" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+            <path d="M52 20 L68 20 L68 42 L80 56 L80 100 Q80 106 72 106 L48 106 Q40 106 40 100 L40 56 L52 42 Z" fill="#99e9f2" stroke="#0b7285" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="47" y1="60" x2="47" y2="96" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>`,
+
+          kantong_plastik: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M36 22 L46 22 L46 42 L74 42 L74 22 L84 22 L92 48 L90 98 Q90 104 82 104 L38 104 Q30 104 30 98 L28 48 Z" fill="#f1f3f5" stroke="#495057" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M44 58 Q60 66 76 58" fill="none" stroke="#adb5bd" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>`,
+
+          kemasan_plastik: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <polygon points="28,22 92,22 86,98 34,98" fill="#fa5252" stroke="#2d1b14" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="36" y="34" width="48" height="22" rx="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+            <text x="60" y="49" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="12" fill="#2d1b14">SNACK</text>
+            <circle cx="52" cy="74" r="9" fill="#ff922b"/>
+            <circle cx="68" cy="76" r="9" fill="#fcc419"/>
+          </svg>`,
+
+          baterai: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="50" y="14" width="20" height="8" rx="3" fill="#adb5bd" stroke="#2d1b14" stroke-width="2.5"/>
+            <rect x="38" y="22" width="44" height="82" rx="8" fill="#212529" stroke="#2d1b14" stroke-width="3"/>
+            <rect x="38" y="22" width="44" height="20" rx="6" fill="#f59f00" stroke="#2d1b14" stroke-width="2.5"/>
+            <polygon points="62,48 48,68 60,68 56,88 72,64 60,64" fill="#ffd43b"/>
+          </svg>`,
+
+          lampu: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M36 48 C36 28, 84 28, 84 48 C84 62, 72 68, 70 80 L50 80 C48 68, 36 62, 36 48 Z" fill="#fff9db" stroke="#2d1b14" stroke-width="3"/>
+            <path d="M52 78 L52 58 L60 64 L68 58 L68 78" fill="none" stroke="#f59f00" stroke-width="2.5"/>
+            <rect x="48" y="80" width="24" height="16" rx="4" fill="#868e96" stroke="#2d1b14" stroke-width="2.5"/>
+            <line x1="48" y1="86" x2="72" y2="86" stroke="#2d1b14" stroke-width="2"/>
+            <line x1="48" y1="91" x2="72" y2="91" stroke="#2d1b14" stroke-width="2"/>
+          </svg>`,
+
+          kaleng_cat: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="32" y="34" width="56" height="68" rx="6" fill="#dee2e6" stroke="#2d1b14" stroke-width="3"/>
+            <ellipse cx="60" cy="34" rx="28" ry="8" fill="#fa5252" stroke="#2d1b14" stroke-width="2.5"/>
+            <path d="M34 38 L34 62 Q38 68 42 58 L42 44 L52 44 L52 70 Q56 76 60 64 L60 42 Z" fill="#fa5252"/>
+            <path d="M30 48 C18 66, 22 88, 60 92 C98 88, 102 66, 90 48" fill="none" stroke="#495057" stroke-width="3"/>
+          </svg>`,
+
+          obat: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="24" y="28" width="32" height="68" rx="6" fill="#ff922b" stroke="#2d1b14" stroke-width="2.5"/>
+            <rect x="28" y="20" width="24" height="8" rx="2" fill="#ffffff" stroke="#2d1b14" stroke-width="2"/>
+            <rect x="26" y="48" width="28" height="24" fill="#ffffff"/>
+            <rect x="64" y="44" width="34" height="52" rx="6" fill="#ced4da" stroke="#2d1b14" stroke-width="2.5"/>
+            <circle cx="75" cy="58" r="5" fill="#fa5252"/>
+            <circle cx="88" cy="58" r="5" fill="#fa5252"/>
+            <circle cx="75" cy="74" r="5" fill="#4dabf7"/>
+            <circle cx="88" cy="74" r="5" fill="#4dabf7"/>
+          </svg>`,
+
+          bahan_kimia: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <rect x="44" y="14" width="20" height="10" rx="2" fill="#fa5252" stroke="#2d1b14" stroke-width="2.5"/>
+            <path d="M34 24 L74 24 L88 38 L88 98 Q88 104 80 104 L36 104 Q28 104 28 98 L28 38 Z" fill="#1c7ed6" stroke="#2d1b14" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="68" y="34" width="12" height="22" rx="4" fill="#66ccff" stroke="#2d1b14" stroke-width="2"/>
+            <rect x="38" y="48" width="40" height="42" rx="6" fill="#ffd43b" stroke="#2d1b14" stroke-width="2"/>
+            <circle cx="58" cy="64" r="8" fill="#2d1b14"/>
+            <line x1="48" y1="80" x2="68" y2="72" stroke="#2d1b14" stroke-width="3" stroke-linecap="round"/>
+            <line x1="48" y1="72" x2="68" y2="80" stroke="#2d1b14" stroke-width="3" stroke-linecap="round"/>
+          </svg>`,
+
+          piala: `<svg class="${sizeClass}" viewBox="0 0 120 120">
+            <path d="M32 24 L88 24 L82 62 C80 76, 40 76, 38 62 Z" fill="#ffd43b" stroke="#5c3c00" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M34 32 C16 32, 16 56, 36 56" fill="none" stroke="#f59f00" stroke-width="5"/>
+            <path d="M86 32 C104 32, 104 56, 84 56" fill="none" stroke="#f59f00" stroke-width="5"/>
+            <rect x="52" y="72" width="16" height="20" fill="#f59f00" stroke="#5c3c00" stroke-width="3"/>
+            <rect x="36" y="92" width="48" height="14" rx="4" fill="#7c2d12" stroke="#2d1b14" stroke-width="3"/>
+            <polygon points="60,34 64,44 74,44 66,50 69,60 60,54 51,60 54,50 46,44 56,44" fill="#fff9db"/>
+          </svg>`
+        };
+        return icons[iconName] || '';
+      }
+    };
+
+    // =========================================================================
+    // 6. SLIDE RENDERERS (SLIDES 1 TO 11)
+    // =========================================================================
+
+    // SLIDE 1: COVER / HALAMAN PEMBUKA
+    function renderSlide1() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[42px] leading-[1.12] text-[#2b8a3e] stroke-white-lg">
+          Jenis-Jenis Sampah<br/>
+          <span class="text-[#1864ab]">dan Cara Memilah Sampah</span><br/>
+          <span class="text-[#c92a2a]">dengan Benar</span>
+        </h1>
+      `;
+      const subHtml = `
+        <div class="wood-plank rounded-2xl px-10 py-1 -mt-2">
+          <span class="font-title font-bold text-[30px] text-[#3d220d]">Kelas 1</span>
+        </div>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-5 px-6 anim-pop">
+          ${ART.topNavButtons({ home: false, sound: true, download: true })}
+
+          ${ART.woodBanner(titleHtml, subHtml, 'w-[740px]')}
+
+          <div class="w-full flex items-end justify-between px-4 flex-1 -mt-2">
+            <div class="mb-1 shrink-0">
+              ${ART.boy('cheer', 'w-[260px] h-auto')}
+            </div>
+
+            <div class="flex flex-col items-center justify-end gap-4 mb-2">
+              <div class="flex items-end justify-center gap-4">
+                ${ART.trashBin('organik', { widthClass: 'w-[175px]' })}
+                ${ART.trashBin('anorganik', { widthClass: 'w-[175px]' })}
+                ${ART.trashBin('b3', { widthClass: 'w-[175px]' })}
+              </div>
+
+              <button onclick="goToPage(2)" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[34px] px-12 py-2.5 rounded-full flex items-center gap-4 cursor-pointer">
+                <span class="w-10 h-10 rounded-full bg-white text-[#2b8a3e] flex items-center justify-center text-2xl shadow-sm">▶</span>
+                <span>Mulai Belajar</span>
+              </button>
+            </div>
+
+            <div class="mb-1 shrink-0">
+              ${ART.girl('wave', 'w-[260px] h-auto')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 2: HALAMAN MENU UTAMA
+    function renderSlide2() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#1864ab] stroke-white-lg">
+          Halo, Sahabat Bumi!
+        </h1>
+      `;
+      const subHtml = `
+        <div class="bg-[#fffdf4] border-3 border-[#e09f3e] rounded-2xl px-8 py-1 -mt-1.5 shadow-sm">
+          <span class="font-title font-bold text-[26px] text-[#2b8a3e]">Mau belajar apa hari ini?</span>
+        </div>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-5 px-6 anim-pop">
+          ${ART.topNavButtons({ home: false, back: true, backTarget: 1, next: true, nextTarget: 3, sound: true })}
+
+          ${ART.woodBanner(titleHtml, subHtml, 'w-[680px]')}
+
+          <div class="w-full flex items-end justify-between px-4 flex-1 my-1">
+            <div class="mb-2 shrink-0">
+              ${ART.boy('point', 'w-[245px] h-auto')}
+            </div>
+
+            <div class="story-card rounded-[34px] p-5 grid grid-cols-2 gap-4 w-[660px] my-auto">
+              <button onclick="goToPage(3)" class="btn-glossy bg-gradient-to-b from-[#8ce99a] to-[#40c057] rounded-[26px] p-3.5 flex flex-col items-center justify-between cursor-pointer">
+                <svg class="w-16 h-16" viewBox="0 0 80 80">
+                  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M40 16 L60 50 L20 50 Z"/>
+                  </g>
+                </svg>
+                <div class="wood-plank rounded-2xl px-4 py-1.5 w-full mt-2">
+                  <span class="font-title font-bold text-[20px] text-[#2d1b0e] leading-tight block">1. Kenali Jenis Sampah</span>
+                </div>
+              </button>
+
+              <button onclick="goToPage(7)" class="btn-glossy bg-gradient-to-b from-[#fff3bf] to-[#fcc419] rounded-[26px] p-3.5 flex flex-col items-center justify-between cursor-pointer">
+                <svg class="w-16 h-16" viewBox="0 0 80 80">
+                  <circle cx="40" cy="40" r="28" fill="#339af0" stroke="#2d1b14" stroke-width="3"/>
+                  <path d="M24 30 C32 22, 44 26, 44 36 C44 46, 30 52, 24 44 Z" fill="#51cf66"/>
+                  <path d="M48 26 C58 28, 62 42, 54 50 C48 54, 44 42, 48 26 Z" fill="#51cf66"/>
+                </svg>
+                <div class="wood-plank rounded-2xl px-4 py-1.5 w-full mt-2">
+                  <span class="font-title font-bold text-[20px] text-[#2d1b0e] leading-tight block">2. Mengapa Sampah Perlu Dipilah?</span>
+                </div>
+              </button>
+
+              <button onclick="goToPage(8)" class="btn-glossy bg-gradient-to-b from-[#a5d8ff] to-[#339af0] rounded-[26px] p-3.5 flex flex-col items-center justify-between cursor-pointer">
+                <svg class="w-16 h-16" viewBox="0 0 80 80">
+                  <rect x="24" y="34" width="34" height="12" rx="5" fill="#868e96" stroke="#2d1b14" stroke-width="3"/>
+                  <rect x="34" y="22" width="14" height="12" rx="3" fill="#adb5bd" stroke="#2d1b14" stroke-width="3"/>
+                  <path d="M28 52 C28 52, 20 64, 28 68 C36 64, 28 52, 28 52 Z" fill="#e7f5ff" stroke="#1864ab" stroke-width="2.5"/>
+                </svg>
+                <div class="wood-plank rounded-2xl px-4 py-1.5 w-full mt-2">
+                  <span class="font-title font-bold text-[20px] text-[#2d1b0e] leading-tight block">3. Bagaimana Cara Memilah Sampah?</span>
+                </div>
+              </button>
+
+              <button onclick="goToPage(9)" class="btn-glossy bg-gradient-to-b from-[#ffc9c9] to-[#ff8787] rounded-[26px] p-3.5 flex flex-col items-center justify-between cursor-pointer">
+                ${ART.item('piala', 'w-16 h-16')}
+                <div class="wood-plank rounded-2xl px-4 py-1.5 w-full mt-2">
+                  <span class="font-title font-bold text-[20px] text-[#2d1b0e] leading-tight block">4. Ayo Berlatih!</span>
+                </div>
+              </button>
+            </div>
+
+            <div class="mb-2 shrink-0">
+              ${ART.girl('wave', 'w-[245px] h-auto')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 3: PENGERTIAN SAMPAH
+    function renderSlide3() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#1864ab] stroke-white-lg">
+          Apa Itu Sampah?
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-5 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 2, next: true, nextTarget: 4 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[640px]')}
+
+          <div class="w-full flex items-end justify-between px-4 flex-1 my-1">
+            <div class="mb-2 shrink-0">
+              ${ART.boy('point', 'w-[240px] h-auto')}
+            </div>
+
+            <div class="flex flex-col items-center gap-3 w-[700px] my-auto">
+              <div class="story-card rounded-[30px] px-8 py-4 w-full text-center">
+                <p class="font-extrabold text-[30px] text-[#183153] leading-snug">
+                  Sampah adalah <span class="text-[#1864ab]">sisa benda atau bahan</span> yang sudah <span class="text-[#c92a2a]">tidak digunakan lagi.</span>
+                </p>
+              </div>
+
+              <div class="story-card rounded-[30px] px-6 py-4 w-full text-center relative pt-7">
+                <span class="bg-[#fcc419] border-3 border-[#2d1b0e] rounded-full px-7 py-1 font-title font-bold text-[25px] text-[#2d1b0e] absolute -top-5 left-1/2 -translate-x-1/2 shadow-sm">
+                  Contoh Sampah:
+                </span>
+                <div class="grid grid-cols-5 gap-3 mt-2">
+                  ${[
+                    { icon: 'kertas', label: 'Kertas' },
+                    { icon: 'botol_plastik', label: 'Botol Plastik' },
+                    { icon: 'sisa_buah', label: 'Sisa Buah' },
+                    { icon: 'kaleng', label: 'Kaleng' },
+                    { icon: 'kardus', label: 'Kardus' }
+                  ].map(ex => `
+                    <div class="flex flex-col items-center bg-[#fff9db] border-2 border-[#e09f3e] rounded-2xl p-2">
+                      ${ART.item(ex.icon, 'w-20 h-20')}
+                      <span class="mt-1 bg-[#e9fac8] border border-[#74b816] rounded-full px-2.5 py-0.5 font-extrabold text-[15.5px] text-[#2b8a3e] leading-tight">
+                        ${ex.label}
+                      </span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <button onclick="goToPage(4)" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[30px] px-12 py-2 rounded-full flex items-center gap-3 cursor-pointer">
+                <span>Lanjut</span>
+                <span>▶</span>
+              </button>
+            </div>
+
+            <div class="mb-4 shrink-0">
+              <svg class="w-[235px] h-auto drop-shadow-md" viewBox="0 0 220 280">
+                <ellipse cx="105" cy="264" rx="82" ry="11" fill="rgba(20,55,20,0.28)"/>
+                <rect x="65" y="45" width="26" height="65" rx="8" fill="#74c0fc" stroke="#1864ab" stroke-width="3" transform="rotate(-12 65 45)"/>
+                <rect x="115" y="55" width="32" height="50" rx="6" fill="#fa5252" stroke="#2d1b14" stroke-width="3" transform="rotate(16 115 55)"/>
+                <polygon points="88,48 124,42 138,88 86,88" fill="#f0be7a" stroke="#4a2308" stroke-width="3"/>
+                <circle cx="84" cy="96" r="22" fill="#f8f9fa" stroke="#495057" stroke-width="3"/>
+                <path d="M36 96 L168 96 L154 252 Q152 262 140 262 L64 262 Q52 262 50 252 Z" fill="#adb5bd" stroke="#2d1b14" stroke-width="4"/>
+                <line x1="72" y1="112" x2="76" y2="246" stroke="#868e96" stroke-width="4" stroke-linecap="round"/>
+                <line x1="102" y1="112" x2="102" y2="246" stroke="#868e96" stroke-width="4" stroke-linecap="round"/>
+                <line x1="132" y1="112" x2="128" y2="246" stroke="#868e96" stroke-width="4" stroke-linecap="round"/>
+                <rect x="28" y="84" width="148" height="16" rx="8" fill="#ced4da" stroke="#2d1b14" stroke-width="3.5"/>
+                <path d="M168 176 L184 176 L180 188 C206 194, 214 238, 198 258 C184 268, 152 268, 140 256 C128 240, 138 196, 168 188 Z" fill="#343a40" stroke="#2d1b14" stroke-width="3.5"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 4: MATERI SAMPAH ORGANIK
+    function renderSlide4() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#2b8a3e] stroke-white-lg">
+          Sampah Organik
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-4 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 3, next: true, nextTarget: 5 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[640px]')}
+
+          <div class="w-full flex items-end justify-between gap-3 px-2 flex-1 my-1">
+            <div class="flex items-end shrink-0 -ml-2">
+              ${ART.boy('point', 'w-[195px] h-auto')}
+              <div class="-ml-4 mb-2">
+                ${ART.trashBin('organik', { widthClass: 'w-[165px]' })}
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3 w-[385px] my-auto">
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#2fb344] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Pengertian
+                </span>
+                <p class="font-extrabold text-[20.5px] text-[#183153] leading-snug text-center">
+                  Sampah organik adalah sampah yang berasal dari <span class="text-[#c92a2a]">makhluk hidup</span>, seperti tumbuhan dan hewan, dan <span class="text-[#2b8a3e]">mudah terurai.</span>
+                </p>
+              </div>
+
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#2fb344] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Ciri-Ciri
+                </span>
+                <ul class="space-y-2 font-extrabold text-[19.5px] text-[#183153]">
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Berasal dari makhluk hidup</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Mudah terurai</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Biasanya berupa sisa makanan atau daun</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="story-card rounded-[28px] p-4 w-[445px] my-auto relative pt-7">
+              <span class="bg-[#2fb344] border-3 border-[#2d1b0e] rounded-full px-8 py-0.5 font-title font-bold text-[24px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                Contoh:
+              </span>
+              <div class="grid grid-cols-3 gap-2.5">
+                ${[
+                  { icon: 'kulit_pisang', label: 'Kulit Pisang' },
+                  { icon: 'daun_kering', label: 'Daun Kering' },
+                  { icon: 'sisa_buah', label: 'Sisa Buah' }
+                ].map(ex => `
+                  <div class="flex flex-col items-center bg-[#f4fce3] border-2 border-[#94d82d] rounded-2xl p-2 text-center">
+                    ${ART.item(ex.icon, 'w-20 h-20')}
+                    <span class="mt-1 bg-[#e9fac8] rounded-full px-2.5 py-0.5 font-extrabold text-[16px] text-[#183153] leading-tight">${ex.label}</span>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="grid grid-cols-2 gap-3 mt-2.5 px-6">
+                ${[
+                  { icon: 'sisa_makanan', label: 'Sisa Makanan' },
+                  { icon: 'sisa_sayuran', label: 'Sisa Sayuran' }
+                ].map(ex => `
+                  <div class="flex flex-col items-center bg-[#f4fce3] border-2 border-[#94d82d] rounded-2xl p-2 text-center">
+                    ${ART.item(ex.icon, 'w-20 h-20')}
+                    <span class="mt-1 bg-[#e9fac8] rounded-full px-3 py-0.5 font-extrabold text-[16px] text-[#183153] leading-tight">${ex.label}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#ffe066] border-3 border-[#e09f3e] rounded-full px-10 py-1.5 shadow-sm">
+            <span class="font-title font-bold text-[23px] text-[#1864ab] stroke-white-sm">
+              Yuk, buang sampah organik di tempatnya!
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 5: MATERI SAMPAH ANORGANIK
+    function renderSlide5() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#1864ab] stroke-white-lg">
+          Sampah Anorganik
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-4 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 4, next: true, nextTarget: 6 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[660px]')}
+
+          <div class="w-full flex items-end justify-between gap-3 px-2 flex-1 my-1">
+            <div class="flex items-end shrink-0 -ml-2">
+              ${ART.boy('point', 'w-[195px] h-auto')}
+              <div class="-ml-4 mb-2">
+                ${ART.trashBin('anorganik', { widthClass: 'w-[165px]' })}
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3 w-[385px] my-auto">
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#f59f00] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Pengertian
+                </span>
+                <p class="font-extrabold text-[20.5px] text-[#183153] leading-snug text-center">
+                  Sampah anorganik adalah sampah yang <span class="text-[#c92a2a]">sulit terurai</span> secara alami, seperti plastik, kaca, dan logam.
+                </p>
+              </div>
+
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#f59f00] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Ciri-Ciri
+                </span>
+                <ul class="space-y-2 font-extrabold text-[19.5px] text-[#183153]">
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Sulit terurai secara alami</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Bisa didaur ulang</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Biasanya berupa plastik, logam, atau kaca</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="story-card rounded-[28px] p-4 w-[445px] my-auto relative pt-7">
+              <span class="bg-[#2fb344] border-3 border-[#2d1b0e] rounded-full px-8 py-0.5 font-title font-bold text-[24px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                Contoh:
+              </span>
+              <div class="grid grid-cols-3 gap-2.5">
+                ${[
+                  { icon: 'botol_plastik', label: 'Botol Plastik' },
+                  { icon: 'kaleng', label: 'Kaleng' },
+                  { icon: 'kardus', label: 'Kardus' },
+                  { icon: 'botol_kaca', label: 'Botol Kaca' },
+                  { icon: 'kantong_plastik', label: 'Kantong Plastik' },
+                  { icon: 'kemasan_plastik', label: 'Kemasan Plastik' }
+                ].map(ex => `
+                  <div class="flex flex-col items-center bg-[#fff9db] border-2 border-[#fcc419] rounded-2xl p-2 text-center">
+                    ${ART.item(ex.icon, 'w-16 h-16')}
+                    <span class="mt-1 bg-[#e9fac8] rounded-full px-2 py-0.5 font-extrabold text-[15px] text-[#183153] leading-tight">${ex.label}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#ffe066] border-3 border-[#e09f3e] rounded-full px-10 py-1.5 shadow-sm">
+            <span class="font-title font-bold text-[23px] text-[#1864ab] stroke-white-sm">
+              Yuk, buang sampah anorganik di tempatnya!
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 6: MATERI SAMPAH B3
+    function renderSlide6() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#c92a2a] stroke-white-lg">
+          Sampah B3
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-4 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 5, next: true, nextTarget: 7 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[600px]')}
+
+          <div class="w-full flex items-end justify-between gap-3 px-2 flex-1 my-1">
+            <div class="flex items-end shrink-0 -ml-2">
+              ${ART.boy('point', 'w-[195px] h-auto')}
+              <div class="-ml-4 mb-2">
+                ${ART.trashBin('b3', { widthClass: 'w-[165px]' })}
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3 w-[385px] my-auto">
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#e03131] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Pengertian
+                </span>
+                <div class="flex items-center gap-3">
+                  <svg class="w-16 h-16 shrink-0" viewBox="0 0 80 80">
+                    <polygon points="40,10 72,66 8,66" fill="#ffd43b" stroke="#2d1b0e" stroke-width="4" stroke-linejoin="round"/>
+                    <rect x="37" y="28" width="6" height="20" rx="3" fill="#2d1b0e"/>
+                    <circle cx="40" cy="56" r="3.5" fill="#2d1b0e"/>
+                  </svg>
+                  <p class="font-extrabold text-[19.5px] text-[#183153] leading-snug">
+                    Sampah B3 adalah sampah yang mengandung bahan <span class="text-[#c92a2a]">berbahaya dan beracun</span>, sehingga perlu penanganan khusus.
+                  </p>
+                </div>
+              </div>
+
+              <div class="story-card rounded-[26px] p-4 relative pt-7">
+                <span class="bg-[#e03131] border-3 border-[#2d1b0e] rounded-full px-6 py-0.5 font-title font-bold text-[23px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                  Ciri-Ciri
+                </span>
+                <ul class="space-y-2 font-extrabold text-[19px] text-[#183153]">
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Berbahaya bagi kesehatan manusia dan lingkungan</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Tidak boleh dicampur dengan sampah biasa</li>
+                  <li class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-full bg-[#2fb344] text-white flex items-center justify-center text-sm shrink-0">✓</span>Perlu penanganan khusus</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="story-card rounded-[28px] p-4 w-[445px] my-auto relative pt-7">
+              <span class="bg-[#2fb344] border-3 border-[#2d1b0e] rounded-full px-8 py-0.5 font-title font-bold text-[24px] text-white absolute -top-4 left-1/2 -translate-x-1/2">
+                Contoh:
+              </span>
+              <div class="grid grid-cols-3 gap-2.5">
+                ${[
+                  { icon: 'baterai', label: 'Baterai Bekas' },
+                  { icon: 'lampu', label: 'Lampu' },
+                  { icon: 'kaleng_cat', label: 'Kaleng Cat' }
+                ].map(ex => `
+                  <div class="flex flex-col items-center bg-[#fff5f5] border-2 border-[#ffa8a8] rounded-2xl p-2 text-center">
+                    ${ART.item(ex.icon, 'w-20 h-20')}
+                    <span class="mt-1 bg-[#ffc9c9] rounded-full px-2.5 py-0.5 font-extrabold text-[15.5px] text-[#183153] leading-tight">${ex.label}</span>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="grid grid-cols-2 gap-3 mt-2.5 px-6">
+                ${[
+                  { icon: 'obat', label: 'Obat Kadaluwarsa' },
+                  { icon: 'bahan_kimia', label: 'Kemasan Bahan Kimia' }
+                ].map(ex => `
+                  <div class="flex flex-col items-center bg-[#fff5f5] border-2 border-[#ffa8a8] rounded-2xl p-2 text-center">
+                    ${ART.item(ex.icon, 'w-20 h-20')}
+                    <span class="mt-1 bg-[#ffc9c9] rounded-full px-2.5 py-0.5 font-extrabold text-[15px] text-[#183153] leading-tight">${ex.label}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#ffe066] border-3 border-[#e09f3e] rounded-full px-10 py-1.5 shadow-sm">
+            <span class="font-title font-bold text-[23px] text-[#1864ab] stroke-white-sm">
+              Yuk, buang sampah <span class="text-[#c92a2a]">B3</span> di <span class="text-[#c92a2a]">tempat khusus!</span>
+            </span>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 7: MENGAPA SAMPAH PERLU DIPILAH?
+    function renderSlide7() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[40px] leading-tight text-[#1864ab] stroke-white-lg">
+          Mengapa Sampah<br/>Perlu Dipilah?
+        </h1>
+      `;
+
+      const benefits = [
+        {
+          text: 'Lingkungan menjadi <span class="text-[#c92a2a]">bersih</span> dan <span class="text-[#c92a2a]">sehat.</span>',
+          badge: `<svg class="w-20 h-14 shrink-0" viewBox="0 0 110 76">
+            <rect width="110" height="76" rx="14" fill="#d0ebff"/>
+            <path d="M0 54 Q55 44 110 54 L110 76 L0 76 Z" fill="#51cf66"/>
+            <circle cx="28" cy="36" r="18" fill="#2fb344"/>
+            <rect x="25" y="46" width="6" height="16" fill="#7c2d12"/>
+            <polygon points="56,36 78,20 100,36" fill="#fa5252"/>
+            <rect x="60" y="36" width="36" height="24" fill="#fff3bf"/>
+          </svg>`
+        },
+        {
+          text: 'Mengurangi <span class="text-[#c92a2a]">pencemaran.</span>',
+          badge: `<svg class="w-20 h-14 shrink-0" viewBox="0 0 110 76">
+            <rect width="110" height="76" rx="14" fill="#8ce99a"/>
+            <path d="M0 32 Q55 18 110 38 L110 68 Q55 52 0 64 Z" fill="#339af0"/>
+            <ellipse cx="64" cy="48" rx="12" ry="7" fill="#ff922b"/>
+            <polygon points="75,48 84,42 84,54" fill="#ff922b"/>
+          </svg>`
+        },
+        {
+          text: 'Memudahkan untuk <span class="text-[#c92a2a]">didaur ulang.</span>',
+          badge: `<svg class="w-20 h-14 shrink-0" viewBox="0 0 110 76">
+            <g fill="none" stroke="#2fb344" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M55 16 L76 54 L34 54 Z"/>
+            </g>
+          </svg>`
+        },
+        {
+          text: 'Menghindari bahaya dari <span class="text-[#c92a2a]">sampah B3.</span>',
+          badge: `<svg class="w-20 h-14 shrink-0" viewBox="0 0 110 76">
+            <polygon points="55,10 88,64 22,64" fill="#ffffff" stroke="#e03131" stroke-width="6" stroke-linejoin="round"/>
+            <rect x="52" y="28" width="6" height="18" rx="3" fill="#e03131"/>
+            <circle cx="55" cy="54" r="3.5" fill="#e03131"/>
+          </svg>`
+        }
+      ];
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-4 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 6, next: true, nextTarget: 8 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[620px]')}
+
+          <div class="w-full flex items-end justify-between px-4 flex-1 my-1">
+            <div class="flex items-end shrink-0 -ml-2 mb-2">
+              ${ART.boy('point', 'w-[225px] h-auto')}
+              <div class="-ml-6 mb-4">
+                ${ART.earth('w-[245px] h-auto')}
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3 w-[560px] my-auto">
+              ${benefits.map(b => `
+                <div class="story-card rounded-full px-5 py-2 flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3.5">
+                    <span class="w-10 h-10 rounded-full bg-[#2fb344] border-2 border-[#2d1b0e] text-white font-black text-2xl flex items-center justify-center shrink-0">✓</span>
+                    <p class="font-extrabold text-[22px] text-[#183153] leading-tight">${b.text}</p>
+                  </div>
+                  ${b.badge}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="w-full flex items-center justify-between px-10">
+            <div class="w-44"></div>
+            <div class="bg-[#ffe066] border-3 border-[#e09f3e] rounded-3xl px-8 py-1.5 text-center shadow-sm">
+              <p class="font-title font-bold text-[22px] text-[#1864ab] stroke-white-sm leading-tight">
+                Kalau kita memilah sampah,<br/>bumi kita akan <span class="text-[#c92a2a]">lebih sehat!</span>
+              </p>
+            </div>
+            <button onclick="goToPage(8)" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[28px] px-9 py-2 rounded-full flex items-center gap-3 cursor-pointer">
+              <span>Lanjut</span>
+              <span>▶</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 8: BAGAIMANA CARA MEMILAH SAMPAH?
+    function renderSlide8() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[40px] leading-tight text-[#1864ab] stroke-white-lg">
+          Bagaimana Cara<br/>Memilah Sampah?
+        </h1>
+      `;
+
+      const steps = [
+        {
+          num: '1',
+          color: 'bg-[#f03e3e]',
+          title: 'Kenali jenis sampahnya.',
+          desc: 'Apakah organik, anorganik, atau B3?'
+        },
+        {
+          num: '2',
+          color: 'bg-[#2fb344]',
+          title: 'Pisahkan sesuai jenisnya.',
+          desc: 'Jangan mencampur sampah.'
+        },
+        {
+          num: '3',
+          color: 'bg-[#f59f00]',
+          title: 'Buang ke tempat yang tepat.',
+          desc: 'Masukkan ke tong warna yang sesuai.'
+        },
+        {
+          num: '4',
+          color: 'bg-[#7950f2]',
+          title: 'Minta bantuan orang dewasa untuk B3.',
+          desc: 'Jaga kebersihan setelah membuang sampah.'
+        }
+      ];
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-4 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 7, next: true, nextTarget: 9 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[620px]')}
+
+          <div class="w-full flex items-end justify-between px-2 flex-1 my-1">
+            <div class="mb-2 shrink-0 -ml-2">
+              ${ART.girl('trashbag', 'w-[255px] h-auto')}
+            </div>
+
+            <div class="flex-1 flex flex-col items-center justify-between h-full pl-2">
+              <div class="grid grid-cols-4 gap-3 w-full mt-3">
+                ${steps.map(s => `
+                  <div class="story-card rounded-[26px] p-3.5 pt-6 text-center relative flex flex-col justify-start">
+                    <span class="w-10 h-10 rounded-full ${s.color} border-3 border-[#2d1b0e] text-white font-title font-bold text-xl flex items-center justify-center absolute -top-5 left-1/2 -translate-x-1/2 shadow-sm">
+                      ${s.num}
+                    </span>
+                    <h3 class="font-extrabold text-[18px] text-[#183153] leading-tight">${s.title}</h3>
+                    <p class="font-bold text-[15px] text-[#495057] leading-snug mt-1.5">${s.desc}</p>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="flex items-end justify-center gap-8 mt-2">
+                ${ART.trashBin('organik', { widthClass: 'w-[180px]', subText: '(daun, sisa makanan)' })}
+                ${ART.trashBin('anorganik', { widthClass: 'w-[180px]', subText: '(plastik, kaca, kardus)' })}
+                ${ART.trashBin('b3', { widthClass: 'w-[180px]', subText: '(baterai, obat, kimia)' })}
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full flex items-center justify-between px-6">
+            <div class="w-40"></div>
+            <div class="bg-[#ffe066] border-3 border-[#e09f3e] rounded-full px-8 py-1.5 shadow-sm">
+              <span class="font-title font-bold text-[21px] text-[#1864ab] stroke-white-sm">
+                Ingat 3 Langkah Hebat: <span class="text-[#c92a2a]">Kenali, Pisahkan, dan Buang pada Tempatnya!</span>
+              </span>
+            </div>
+            <button onclick="goToPage(9)" class="btn-glossy bg-gradient-to-b from-[#ff6b6b] to-[#c92a2a] text-white font-title font-bold text-[24px] px-7 py-1.5 rounded-full flex items-center gap-2 cursor-pointer shrink-0">
+              <span>Ayo Kuis!</span>
+              <span>▶</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 9: GAME INTERAKTIF "YUK, MEMILAH SAMPAH!" (KLIK LANGSUNG TONG SAMPAH)
+    function renderSlide9() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[42px] text-[#1864ab] stroke-white-lg">
+          Ayo Berlatih!
+        </h1>
+      `;
+      const subHtml = `
+        <div class="bg-[#fffdf4] border-3 border-[#e09f3e] rounded-2xl px-7 py-0.5 -mt-1.5 shadow-sm">
+          <span class="font-title font-bold text-[22px] text-[#2b8a3e]">Yuk, Memilah Sampah!</span>
+        </div>
+      `;
+
+      if (!state.gameStarted) {
+        return `
+          <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-5 px-6 anim-pop">
+            ${ART.topNavButtons({ home: true, back: true, backTarget: 8, next: true, nextTarget: 10, sound: true })}
+
+            ${ART.woodBanner(titleHtml, subHtml, 'w-[600px]')}
+
+            <div class="w-full flex items-end justify-between px-4 flex-1 my-1">
+              <div class="mb-2 shrink-0">
+                ${ART.boy('point', 'w-[240px] h-auto')}
+              </div>
+
+              <div class="story-card rounded-[34px] p-6 w-[600px] my-auto text-center">
+                <h2 class="font-title font-bold text-[30px] text-[#183153]">
+                  Halo, Sahabat Bumi! 👋
+                </h2>
+                <p class="font-extrabold text-[18px] text-[#495057] mt-1">
+                  Perhatikan gambar sampahnya satu per satu, lalu klik tong sampah yang tepat!
+                </p>
+
+                <div class="mt-4 space-y-3 text-left max-w-md mx-auto">
+                  <div>
+                    <label class="block font-title font-bold text-[19px] text-[#183153] mb-1">
+                      Nama Lengkap Siswa:
+                    </label>
+                    <input
+                      id="input-student-name"
+                      type="text"
+                      value="${escapeHtml(state.studentName)}"
+                      onkeydown="if(event.key==='Enter') startGameWithStudent()"
+                      placeholder="Contoh: Budi Santoso"
+                      class="w-full px-4 py-2.5 rounded-2xl border-3 border-[#2d1b0e] bg-white font-extrabold text-[19px] text-[#183153] focus:outline-none focus:border-[#228be6]"
+                    />
+                  </div>
+                  <div>
+                    <label class="block font-title font-bold text-[19px] text-[#183153] mb-1">
+                      Kelas:
+                    </label>
+                    <input
+                      id="input-student-class"
+                      type="text"
+                      value="${escapeHtml(state.studentClass || '1 SD')}"
+                      onkeydown="if(event.key==='Enter') startGameWithStudent()"
+                      placeholder="Contoh: 1A"
+                      class="w-full px-4 py-2.5 rounded-2xl border-3 border-[#2d1b0e] bg-white font-extrabold text-[19px] text-[#183153] focus:outline-none focus:border-[#228be6]"
+                    />
+                  </div>
+                </div>
+
+                <button onclick="startGameWithStudent()" class="btn-glossy mt-6 bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[30px] px-10 py-2.5 rounded-full cursor-pointer">
+                  ▶ MULAI BERMAIN
+                </button>
+              </div>
+
+              <div class="mb-2 shrink-0">
+                ${ART.girl('wave', 'w-[240px] h-auto')}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const orderedQuestions = getOrderedQuestions();
+      const safeIndex = Math.max(0, Math.min(state.currentQIndex, orderedQuestions.length - 1));
+      const q = orderedQuestions[safeIndex];
+      const rec = state.records[q.id];
+      const isCompleted = rec && rec.completed;
+      const isSolved = rec && rec.solved;
+      const triedBins = rec ? rec.triedBins : [];
+      const activeFeedbackType = state.feedback
+        ? state.feedback.type
+        : (rec
+            ? (rec.completed ? (rec.solved ? 'correct' : 'wrong_2') : 'wrong_1')
+            : null);
+      const stats = computeScoreStats();
+      const progressPct = Math.round(((safeIndex + (isCompleted ? 1 : 0)) / GAME_QUESTIONS.length) * 100);
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-3 pb-4 px-5 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 8, next: true, nextTarget: 10, sound: true })}
+
+          ${ART.woodBanner(titleHtml, subHtml, 'w-[540px]')}
+
+          <!-- Progress & Live Score Bar -->
+          <div class="w-[880px] bg-[#fffdf4] border-3 border-[#e09f3e] rounded-full px-5 py-1.5 flex items-center justify-between gap-4 shadow-sm mt-1">
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="bg-[#228be6] text-white font-title font-bold text-[16px] px-3.5 py-0.5 rounded-full border-2 border-[#2d1b0e]">
+                SOAL ${safeIndex + 1} DARI ${GAME_QUESTIONS.length}
+              </span>
+              <span class="font-extrabold text-[15px] text-[#183153]">
+                (${escapeHtml(state.studentName)} - ${escapeHtml(state.studentClass)})
+              </span>
+            </div>
+
+            <div class="flex-1 bg-[#e9ecef] h-4 rounded-full border-2 border-[#2d1b0e] overflow-hidden">
+              <div class="bg-gradient-to-r from-[#51cf66] to-[#2b8a3e] h-full transition-all duration-300" style="width: ${progressPct}%"></div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0 font-extrabold text-[14.5px]">
+              <span class="bg-[#d3f9d8] text-[#2b8a3e] border border-[#2fb344] px-2.5 py-0.5 rounded-full">
+                Coba 1: ${stats.correctFirstCount}
+              </span>
+              <span class="bg-[#fff3bf] text-[#d97706] border border-[#f59f00] px-2.5 py-0.5 rounded-full">
+                Coba 2: ${stats.correctSecondCount}
+              </span>
+              <span class="bg-[#e7f5ff] text-[#1864ab] border border-[#339af0] px-2.5 py-0.5 rounded-full">
+                Skor: ${stats.nilaiAkhir}
+              </span>
+            </div>
+          </div>
+
+          <!-- Main Game Stage: Boy + Single Item Card + 3 Clickable Bins -->
+          <div class="w-full flex items-end justify-between px-2 flex-1 my-1">
+            <div class="mb-2 shrink-0 -ml-2 relative">
+              <div class="bg-white border-3 border-[#228be6] rounded-2xl px-3 py-1.5 text-center shadow-sm mb-1 max-w-[195px]">
+                <p class="font-extrabold text-[14.5px] text-[#183153] leading-tight">
+                  Klik tong sampah yang <span class="text-[#c92a2a]">tepat, ya!</span>
+                </p>
+              </div>
+              ${ART.boy('point', 'w-[205px] h-auto')}
+            </div>
+
+            <div class="flex-1 flex flex-col items-center justify-between h-full px-3">
+              <!-- Single Large Item Display -->
+              <div class="story-card rounded-[30px] px-7 py-2.5 flex items-center justify-between gap-5 mt-1 relative w-full max-w-[660px]">
+                <div class="flex items-center gap-5">
+                  <div
+                    class="${isSolved ? 'anim-fly-bin' : (!isCompleted ? 'anim-bounce' : '')} bg-[#fff9db] border-3 border-[#fcc419] rounded-2xl p-2 shadow-sm shrink-0"
+                  >
+                    ${ART.item(q.icon, 'w-24 h-24')}
+                  </div>
+                  <div class="text-left">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="bg-[#e7f5ff] text-[#1864ab] border border-[#74c0fc] rounded-full px-3 py-0.5 font-extrabold text-[13.5px]">
+                        Perhatikan Gambar Sampah:
+                      </span>
+                      <span class="bg-[#fff3bf] text-[#d97706] border border-[#fcc419] rounded-full px-3 py-0.5 font-extrabold text-[13.5px]">
+                        ${isCompleted ? 'Selesai' : (rec ? 'Kesempatan ke-2 (Terakhir)' : 'Kesempatan ke-1')}
+                      </span>
+                    </div>
+                    <h2 class="font-title font-bold text-[34px] text-[#183153] leading-tight mt-0.5">
+                      ${q.name}
+                    </h2>
+                    <p class="font-extrabold text-[16.5px] text-[#495057]">
+                      ${isCompleted ? 'Klik tombol Lanjut untuk ke soal berikutnya!' : 'Klik tong sampah yang sesuai untuk benda ini!'}
+                    </p>
+                  </div>
+                </div>
+                ${isCompleted ? `
+                  <button onclick="advanceGameQuestion()" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[20px] px-5 py-2.5 rounded-2xl shrink-0 cursor-pointer anim-pop">
+                    ${safeIndex < GAME_QUESTIONS.length - 1 ? 'Lanjut ▶' : 'Nilai 🏆'}
+                  </button>
+                ` : ''}
+              </div>
+
+              <!-- 3 Interactive Clickable Cartoon Trash Bins -->
+              <div class="flex items-end justify-center gap-7 my-1">
+                ${[
+                  { type: 'organik', sub: '(daun, sisa makanan)', btnBg: 'bg-[#2fb344]', btnText: 'Klik Tong Hijau' },
+                  { type: 'anorganik', sub: '(plastik, kaca, kardus)', btnBg: 'bg-[#f59f00]', btnText: 'Klik Tong Kuning' },
+                  { type: 'b3', sub: '(baterai, obat, kimia)', btnBg: 'bg-[#e03131]', btnText: 'Klik Tong Merah' }
+                ].map(bin => {
+                  const isTriedWrong = triedBins.includes(bin.type) && bin.type !== q.correctBin;
+                  const isLocked = isCompleted || isTriedWrong;
+                  const animClass = state.shakingBin === bin.type
+                    ? 'anim-shake'
+                    : (state.celebratingBin === bin.type ? 'anim-celebrate' : (!isLocked ? 'hover:-translate-y-2 active:scale-95' : ''));
+                  return `
+                    <button
+                      type="button"
+                      ${isLocked ? 'disabled' : ''}
+                      onclick="handleBinSelect('${bin.type}')"
+                      class="group relative flex flex-col items-center transition-all duration-150 focus:outline-none ${animClass} ${isTriedWrong ? 'opacity-55 cursor-not-allowed grayscale-[35%]' : (isCompleted ? 'cursor-default' : 'cursor-pointer')}"
+                    >
+                      ${ART.trashBin(bin.type, { widthClass: 'w-[158px]', openTop: true, subText: bin.sub })}
+                      ${!isLocked ? `
+                        <span class="-mt-1.5 ${bin.btnBg} text-white border-2 border-[#2d1b0e] font-title font-bold text-[14.5px] px-4 py-0.5 rounded-full shadow-sm group-hover:scale-105 transition-transform pointer-events-none">
+                          👆 ${bin.btnText}
+                        </span>
+                      ` : ''}
+                      ${isTriedWrong ? `
+                        <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#c92a2a] text-white border-2 border-white font-title font-bold text-[14px] px-3 py-1 rounded-full shadow-md whitespace-nowrap pointer-events-none">
+                          ✗ Sudah Dicoba
+                        </span>
+                      ` : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <div class="w-[150px] shrink-0 hidden lg:flex flex-col items-center justify-end mb-2">
+              ${ART.girl('wave', 'w-[185px] h-auto')}
+            </div>
+          </div>
+
+          <!-- Bottom Instant Feedback Banner -->
+          <div class="w-[980px] min-h-[68px] flex items-center justify-center">
+            ${activeFeedbackType === 'correct' ? `
+              <div class="w-full bg-[#ebfbee] border-4 border-[#2fb344] rounded-full px-6 py-2 flex items-center justify-between gap-4 shadow-md anim-pop">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl">🌟</span>
+                  <div>
+                    <h3 class="font-title font-bold text-[20px] text-[#2b8a3e] leading-tight">
+                      HEBAT! JAWABAN KAMU BENAR! ${rec && rec.isFirstCorrect ? '(Percobaan 1: +10 Poin)' : '(Percobaan 2: +5 Poin)'}
+                    </h3>
+                    <p class="font-extrabold text-[14.5px] text-[#183153]">${q.explanation}</p>
+                  </div>
+                </div>
+                <button onclick="advanceGameQuestion()" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[18px] px-6 py-2 rounded-full shrink-0 cursor-pointer">
+                  ${safeIndex < GAME_QUESTIONS.length - 1 ? 'LANJUT KE SOAL BERIKUTNYA ▶' : 'LIHAT HASIL NILAI 🏆'}
+                </button>
+              </div>
+            ` : (activeFeedbackType === 'wrong_1' ? `
+              <div class="w-full bg-[#fff9db] border-4 border-[#f59f00] rounded-full px-6 py-2 flex items-center justify-between gap-4 shadow-md anim-pop">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl">💡</span>
+                  <div>
+                    <h3 class="font-title font-bold text-[20px] text-[#d97706] leading-tight">
+                      PERCOBAAN 1 BELUM TEPAT — YUK COBA SEKALI LAGI!
+                    </h3>
+                    <p class="font-extrabold text-[14.5px] text-[#183153]">${q.hint}</p>
+                  </div>
+                </div>
+                <span class="bg-[#ffe8a1] text-[#b45309] border-2 border-[#f59f00] font-title font-bold text-[15px] px-4 py-1 rounded-full shrink-0">
+                  Sisa 1 Kesempatan!
+                </span>
+              </div>
+            ` : (activeFeedbackType === 'wrong_2' ? `
+              <div class="w-full bg-[#fff5f5] border-4 border-[#fa5252] rounded-full px-6 py-2 flex items-center justify-between gap-4 shadow-md anim-pop">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl">📘</span>
+                  <div>
+                    <h3 class="font-title font-bold text-[19px] text-[#c92a2a] leading-tight">
+                      PERCOBAAN 2 BELUM TEPAT (0 Poin) — JAWABAN BENAR: ${q.correctLabel.toUpperCase()}
+                    </h3>
+                    <p class="font-extrabold text-[14px] text-[#183153]">${q.explanation}</p>
+                  </div>
+                </div>
+                <button onclick="advanceGameQuestion()" class="btn-glossy bg-gradient-to-b from-[#4dabf7] to-[#1c7ed6] text-white font-title font-bold text-[18px] px-6 py-2 rounded-full shrink-0 cursor-pointer">
+                  ${safeIndex < GAME_QUESTIONS.length - 1 ? 'SOAL BERIKUTNYA ▶' : 'LIHAT HASIL NILAI 🏆'}
+                </button>
+              </div>
+            ` : `
+              <div class="story-card rounded-full px-8 py-2 flex items-center gap-3">
+                ${ART.item('piala', 'w-8 h-8')}
+                <span class="font-title font-bold text-[20px] text-[#183153]">
+                  Ayo klik tong <span class="text-[#2b8a3e]">Hijau</span>, <span class="text-[#d97706]">Kuning</span>, atau <span class="text-[#c92a2a]">Merah</span> yang sesuai!
+                </span>
+              </div>
+            `))}
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 10: REKAP NILAI DAN HASIL BELAJAR ANAK (STATUS TERBAGI DUA: PERCOBAAN 1 & PERCOBAAN 2)
+    function renderSlide10() {
+      const stats = computeScoreStats();
+      const orderedQuestions = getOrderedQuestions();
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[40px] text-[#1864ab] stroke-white-lg">
+          Hasil Belajarmu, Sahabat Bumi!
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-3 pb-4 px-5 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 9, next: true, nextTarget: 11 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[700px]')}
+
+          <div class="w-full flex items-stretch justify-between gap-4 px-2 flex-1 my-2 overflow-hidden">
+            <!-- Left Column: Boy + Trophy + Score Card -->
+            <div class="w-[385px] shrink-0 flex flex-col justify-between gap-2">
+              <div class="story-card rounded-[28px] p-3.5 flex items-center justify-between bg-gradient-to-b from-[#fffdf4] to-[#fff9db]">
+                <div class="flex items-center gap-2.5">
+                  ${ART.item('piala', 'w-16 h-16')}
+                  <div>
+                    <span class="bg-[#fcc419] border-2 border-[#2d1b0e] rounded-full px-3 py-0.5 font-title font-bold text-[13.5px] text-[#2d1b0e]">
+                      Nilai Akhir Kamu
+                    </span>
+                    <div class="font-title font-bold text-[44px] text-[#1864ab] leading-none mt-1">
+                      ${stats.nilaiAkhir} <span class="text-[20px] text-[#495057]">/ 100</span>
+                    </div>
+                    <p class="font-extrabold text-[13.5px] text-[#2b8a3e] mt-0.5">
+                      Persentase: ${stats.persentase}%
+                    </p>
+                  </div>
+                </div>
+                <div class="text-right font-extrabold text-[13px] text-[#183153] bg-white border-2 border-[#e09f3e] rounded-2xl p-2.5">
+                  <div>Nama: <span class="text-[#1864ab]">${escapeHtml(state.studentName || 'Sahabat Bumi')}</span></div>
+                  <div>Kelas: <span class="text-[#2b8a3e]">${escapeHtml(state.studentClass || '1 SD')}</span></div>
+                  <div class="text-[11.5px] text-[#495057] mt-0.5">${escapeHtml(state.dateCompleted)}</div>
+                </div>
+              </div>
+
+              <!-- 4 Mini Stat Badges -->
+              <div class="grid grid-cols-4 gap-2 text-center">
+                <div class="story-card rounded-2xl p-2">
+                  <div class="font-extrabold text-[11.5px] text-[#495057]">Total Soal</div>
+                  <div class="font-title font-bold text-[24px] text-[#183153]">${stats.totalSoal}</div>
+                </div>
+                <div class="bg-[#ebfbee] border-3 border-[#2fb344] rounded-2xl p-2">
+                  <div class="font-extrabold text-[11.5px] text-[#2b8a3e]">Benar Coba 1</div>
+                  <div class="font-title font-bold text-[24px] text-[#2b8a3e]">${stats.correctFirstCount}</div>
+                </div>
+                <div class="bg-[#fff9db] border-3 border-[#f59f00] rounded-2xl p-2">
+                  <div class="font-extrabold text-[11.5px] text-[#d97706]">Benar Coba 2</div>
+                  <div class="font-title font-bold text-[24px] text-[#d97706]">${stats.correctSecondCount}</div>
+                </div>
+                <div class="bg-[#fff5f5] border-3 border-[#fa5252] rounded-2xl p-2">
+                  <div class="font-extrabold text-[11.5px] text-[#c92a2a]">Salah 2x</div>
+                  <div class="font-title font-bold text-[24px] text-[#c92a2a]">${stats.wrongBothCount}</div>
+                </div>
+              </div>
+
+              <!-- Motivation + Character -->
+              <div class="story-card rounded-[26px] p-3 flex items-center gap-3 flex-1">
+                <div class="shrink-0 -ml-2 -mb-3">
+                  ${ART.boy('cheer', 'w-[110px] h-auto')}
+                </div>
+                <div>
+                  <h3 class="font-title font-bold text-[21px] text-[#1864ab] leading-tight">
+                    ${stats.titleMotivasi}
+                  </h3>
+                  <p class="font-extrabold text-[13.5px] text-[#183153] leading-snug mt-1">
+                    ${stats.teksMotivasi}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Detailed Answer Breakdown Table (Status Terbagi Dua: Percobaan 1 & Percobaan 2) -->
+            <div class="flex-1 story-card rounded-[28px] p-3.5 flex flex-col overflow-hidden">
+              <div class="flex items-center justify-between mb-2">
+                <h3 class="font-title font-bold text-[19px] text-[#183153]">
+                  Rekap Hasil Pemilahan Sampah (10 Soal)
+                </h3>
+                <span class="text-[12px] font-extrabold text-[#495057] bg-[#fff3bf] px-3 py-0.5 rounded-full border border-[#e09f3e]">
+                  Coba 1 Benar = +10 | Coba 2 Benar = +5 | Salah 2x = 0
+                </span>
+              </div>
+
+              <div class="flex-1 overflow-y-auto custom-scroll rounded-2xl border-2 border-[#e09f3e] bg-white">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-[#fcc419] text-[#2d1b0e] font-title font-bold text-[13.5px] sticky top-0 z-10">
+                    <tr>
+                      <th class="py-2 px-2 border-b-2 border-[#e09f3e] text-center">No</th>
+                      <th class="py-2 px-2.5 border-b-2 border-[#e09f3e]">Nama Sampah</th>
+                      <th class="py-2 px-2.5 border-b-2 border-[#e09f3e]">Jenis Sampah (Benar)</th>
+                      <th class="py-2 px-2.5 border-b-2 border-[#e09f3e]">Jawaban Pilihan Siswa</th>
+                      <th class="py-2 px-2.5 border-b-2 border-[#e09f3e] text-center">Status Percobaan (1 & 2)</th>
+                      <th class="py-2 px-2 border-b-2 border-[#e09f3e] text-center">Poin</th>
+                    </tr>
+                  </thead>
+                  <tbody class="font-extrabold text-[12.5px] divide-y divide-[#ffe8a1]">
+                    ${orderedQuestions.map((q, idx) => {
+                      const rec = state.records[q.id];
+                      const firstLabel = rec ? (BIN_LABELS[rec.firstAnswer] || '-') : '-';
+                      const secondLabel = rec && rec.secondAnswer ? (BIN_LABELS[rec.secondAnswer] || '-') : null;
+                      const poin = !rec ? 0 : (rec.isFirstCorrect ? 10 : (rec.solved && rec.attempts === 2 ? 5 : 0));
+
+                      const pilihanHtml = !rec
+                        ? `<span class="text-gray-400">Belum dijawab</span>`
+                        : (rec.isFirstCorrect
+                            ? `<div class="text-[#2b8a3e]">1. ${firstLabel}</div>`
+                            : `<div class="text-[#c92a2a]">1. ${firstLabel}</div>
+                               ${secondLabel ? `<div class="${rec.solved ? 'text-[#2b8a3e]' : 'text-[#c92a2a]'}">2. ${secondLabel}</div>` : ''}`);
+
+                      const statusSplitHtml = !rec
+                        ? `<span class="text-gray-400">-</span>`
+                        : (rec.isFirstCorrect
+                            ? `<div class="inline-flex flex-col items-center gap-0.5">
+                                 <span class="bg-[#d3f9d8] text-[#2b8a3e] border border-[#2fb344] px-2.5 py-0.5 rounded-full">✅ Percobaan 1: Benar</span>
+                               </div>`
+                            : `<div class="inline-flex flex-col items-center gap-1">
+                                 <span class="bg-[#ffe3e3] text-[#c92a2a] border border-[#fa5252] px-2 py-0.5 rounded-full text-[11.5px]">❌ Percobaan 1: Salah</span>
+                                 ${rec.solved
+                                   ? `<span class="bg-[#d3f9d8] text-[#2b8a3e] border border-[#2fb344] px-2 py-0.5 rounded-full text-[11.5px]">✅ Percobaan 2: Benar</span>`
+                                   : (rec.completed
+                                       ? `<span class="bg-[#ffe3e3] text-[#c92a2a] border border-[#fa5252] px-2 py-0.5 rounded-full text-[11.5px]">❌ Percobaan 2: Salah</span>`
+                                       : `<span class="bg-[#fff3bf] text-[#d97706] px-2 py-0.5 rounded-full text-[11.5px]">⏳ Menunggu Coba 2</span>`)}
+                               </div>`);
+
+                      return `
+                        <tr class="${rec && !rec.isFirstCorrect ? 'bg-[#fff9db]/45' : ''}">
+                          <td class="py-1.5 px-2 text-center text-[#183153]">${idx + 1}</td>
+                          <td class="py-1.5 px-2.5">
+                            <div class="flex items-center gap-2">
+                              ${ART.item(q.icon, 'w-8 h-8 shrink-0')}
+                              <span class="text-[#183153]">${q.name}</span>
+                            </div>
+                          </td>
+                          <td class="py-1.5 px-2.5 text-[#1864ab]">${q.correctLabel}</td>
+                          <td class="py-1.5 px-2.5 leading-snug">${pilihanHtml}</td>
+                          <td class="py-1.5 px-2.5 text-center">${statusSplitHtml}</td>
+                          <td class="py-1.5 px-2 text-center font-title text-[16px] ${poin === 10 ? 'text-[#2b8a3e]' : (poin === 5 ? 'text-[#d97706]' : 'text-[#c92a2a]')}">+${poin}</td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Action Buttons -->
+          <div class="flex items-center justify-center gap-3">
+            <button onclick="printStudentReport()" class="btn-glossy bg-gradient-to-b from-[#4dabf7] to-[#1c7ed6] text-white font-title font-bold text-[17.5px] px-5 py-2 rounded-full cursor-pointer">
+              🖨️ CETAK HASIL NILAI
+            </button>
+            <button onclick="downloadHtmlFile()" class="btn-glossy bg-gradient-to-b from-[#3bc9db] to-[#0b7285] text-white font-title font-bold text-[17.5px] px-5 py-2 rounded-full cursor-pointer">
+              💾 UNDUH FILE HTML
+            </button>
+            <button onclick="resetGame()" class="btn-glossy bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] text-white font-title font-bold text-[17.5px] px-5 py-2 rounded-full cursor-pointer">
+              🔄 ULANGI PERMAINAN
+            </button>
+            <button onclick="goToPage(2)" class="btn-glossy bg-gradient-to-b from-[#ffd43b] to-[#f59f00] text-[#2d1b0e] font-title font-bold text-[17.5px] px-5 py-2 rounded-full cursor-pointer">
+              🏠 KEMBALI KE BERANDA
+            </button>
+            <button onclick="goToPage(11)" class="btn-glossy bg-gradient-to-b from-[#9775fa] to-[#6741d9] text-white font-title font-bold text-[17.5px] px-5 py-2 rounded-full cursor-pointer">
+              LANJUT KE PENUTUP ▶
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // SLIDE 11: HALAMAN PENUTUP
+    function renderSlide11() {
+      const titleHtml = `
+        <h1 class="font-title font-bold text-[44px] text-[#2b8a3e] stroke-white-lg">
+          Hebat, Sahabat Bumi!
+        </h1>
+      `;
+
+      return `
+        <div class="w-full h-full relative flex flex-col items-center justify-between pt-4 pb-5 px-6 anim-pop">
+          ${ART.topNavButtons({ home: true, back: true, backTarget: 10 })}
+
+          ${ART.woodBanner(titleHtml, '', 'w-[660px]')}
+
+          <svg class="w-12 h-12 absolute top-32 left-80 anim-butterfly pointer-events-none" viewBox="0 0 60 60">
+            <path d="M30 30 C12 10, 6 28, 28 32 C10 38, 16 52, 30 36 Z" fill="#ffd43b" stroke="#2d1b14" stroke-width="2.5"/>
+            <path d="M30 30 C48 10, 54 28, 32 32 C50 38, 44 52, 30 36 Z" fill="#ffd43b" stroke="#2d1b14" stroke-width="2.5"/>
+          </svg>
+          <svg class="w-12 h-12 absolute top-28 right-80 anim-butterfly pointer-events-none" style="animation-delay: -2s;" viewBox="0 0 60 60">
+            <path d="M30 30 C12 10, 6 28, 28 32 C10 38, 16 52, 30 36 Z" fill="#ff8787" stroke="#2d1b14" stroke-width="2.5"/>
+            <path d="M30 30 C48 10, 54 28, 32 32 C50 38, 44 52, 30 36 Z" fill="#ff8787" stroke="#2d1b14" stroke-width="2.5"/>
+          </svg>
+
+          <div class="w-full flex items-end justify-between px-4 flex-1 my-1">
+            <div class="mb-1 shrink-0">
+              ${ART.boy('cheer', 'w-[255px] h-auto')}
+            </div>
+
+            <div class="flex flex-col items-center justify-between gap-3 w-[640px] my-auto">
+              <div class="story-card rounded-[32px] px-7 py-4 text-center w-full">
+                <p class="font-extrabold text-[22px] text-[#183153] leading-snug">
+                  Sekarang kamu sudah belajar mengenal <span class="text-[#1864ab]">jenis-jenis sampah</span> dan <span class="text-[#2b8a3e]">cara memilah sampah dengan benar.</span>
+                </p>
+                <div class="bg-[#fff9db] border-2 border-[#fcc419] rounded-2xl px-5 py-2.5 mt-3">
+                  <p class="font-extrabold text-[19px] text-[#183153] leading-snug">
+                    Yuk, biasakan memilah sampah di rumah, sekolah, dan lingkungan sekitar kita!
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-center gap-5">
+                ${ART.earth('w-[155px] h-auto')}
+                <div class="bg-gradient-to-b from-[#51cf66] to-[#2b8a3e] border-4 border-[#2d1b0e] rounded-3xl px-7 py-3 text-center shadow-md">
+                  <p class="font-title font-bold text-[25px] text-white stroke-dark-sm leading-tight">
+                    Jaga Kebersihan Lingkungan,<br/>Untuk Masa Depan Kita!
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-center gap-4 mt-1">
+                <button onclick="goToPage(1)" class="btn-glossy bg-gradient-to-b from-[#4dabf7] to-[#1c7ed6] text-white font-title font-bold text-[22px] px-8 py-2 rounded-full cursor-pointer">
+                  🏠 Kembali ke Beranda
+                </button>
+                <button onclick="goToPage(10)" class="btn-glossy bg-gradient-to-b from-[#ffd43b] to-[#f59f00] text-[#2d1b0e] font-title font-bold text-[22px] px-8 py-2 rounded-full cursor-pointer">
+                  🏆 Lihat Hasil Nilai
+                </button>
+              </div>
+            </div>
+
+            <div class="mb-1 shrink-0">
+              ${ART.girl('wave', 'w-[255px] h-auto')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. PRINTABLE A4 REPORT GENERATOR & MAIN RENDER DISPATCHER
+    // =========================================================================
+    function printStudentReport() {
+      const container = document.getElementById('print-report-container');
+      if (!container) return;
+
+      const stats = computeScoreStats();
+      const orderedQuestions = getOrderedQuestions();
+
+      container.innerHTML = `
+        <div style="font-family: 'Nunito', Arial, sans-serif; max-width: 820px; margin: 0 auto; color: #183153;">
+          <div style="text-align: center; border-bottom: 3px solid #2b8a3e; padding-bottom: 12px; margin-bottom: 16px;">
+            <h1 style="font-size: 22px; font-weight: 900; margin: 0; color: #1864ab;">
+              LAPORAN HASIL BELAJAR SISWA
+            </h1>
+            <p style="font-size: 15px; font-weight: 700; margin: 4px 0 0;">
+              Materi: Jenis-Jenis Sampah dan Cara Memilah Sampah dengan Benar (Kelas 1 SD)
+            </p>
+          </div>
+
+          <table style="width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 14px;">
+            <tr>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da; width: 50%;"><strong>Nama Siswa:</strong> ${escapeHtml(state.studentName || 'Sahabat Bumi')}</td>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da; width: 50%;"><strong>Nilai Akhir:</strong> ${stats.nilaiAkhir} / 100 (${stats.persentase}%)</td>
+            </tr>
+            <tr>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da;"><strong>Kelas:</strong> ${escapeHtml(state.studentClass || '1 SD')}</td>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da;"><strong>Coba 1 Benar:</strong> ${stats.correctFirstCount} | <strong>Coba 2 Benar:</strong> ${stats.correctSecondCount} | <strong>Salah 2x:</strong> ${stats.wrongBothCount}</td>
+            </tr>
+            <tr>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da;"><strong>Tanggal Pengerjaan:</strong> ${escapeHtml(state.dateCompleted)}</td>
+              <td style="padding: 6px 10px; border: 1px solid #ced4da;"><strong>Total Soal:</strong> ${stats.totalSoal} Soal (Maks. 2x Percobaan)</td>
+            </tr>
+          </table>
+
+          <div style="background: #f4fce3; border: 1px solid #74b816; border-radius: 8px; padding: 10px 14px; margin-bottom: 16px; font-size: 14px;">
+            <strong>Evaluasi Guru / Sistem (${stats.titleMotivasi}):</strong> ${stats.teksMotivasi}
+          </div>
+
+          <table style="width: 100%; border-collapse: collapse; font-size: 12.5px;">
+            <thead>
+              <tr style="background: #e9ecef;">
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: center;">No</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: left;">Nama Sampah</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: left;">Jenis Sampah (Jawaban Benar)</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: left;">Jawaban Pilihan Siswa</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: center;">Status Percobaan 1</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: center;">Status Percobaan 2</th>
+                <th style="border: 1px solid #adb5bd; padding: 6px; text-align: center;">Poin</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${orderedQuestions.map((q, idx) => {
+                const rec = state.records[q.id];
+                const firstLabel = rec ? (BIN_LABELS[rec.firstAnswer] || '-') : '-';
+                const secondLabel = rec && rec.secondAnswer ? (BIN_LABELS[rec.secondAnswer] || '-') : null;
+                const poin = !rec ? 0 : (rec.isFirstCorrect ? 10 : (rec.solved && rec.attempts === 2 ? 5 : 0));
+
+                const pilihanTxt = !rec
+                  ? 'Belum dijawab'
+                  : (rec.isFirstCorrect ? `1. ${firstLabel}` : `1. ${firstLabel}${secondLabel ? `<br/>2. ${secondLabel}` : ''}`);
+                const status1Txt = !rec ? '-' : (rec.isFirstCorrect ? 'Benar' : 'Salah');
+                const status2Txt = !rec ? '-' : (rec.isFirstCorrect ? 'Langsung Tepat (1x)' : (rec.solved ? 'Benar' : (rec.completed ? 'Salah' : 'Belum Selesai')));
+
+                return `
+                  <tr>
+                    <td style="border: 1px solid #adb5bd; padding: 6px; text-align: center;">${idx + 1}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px;">${q.name}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px;">${q.correctLabel}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px;">${pilihanTxt}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px; text-align: center; color: ${rec && rec.isFirstCorrect ? '#2b8a3e' : '#c92a2a'}; font-weight: bold;">${status1Txt}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px; text-align: center; color: ${rec && !rec.isFirstCorrect && rec.solved ? '#2b8a3e' : (rec && !rec.solved ? '#c92a2a' : '#495057')}; font-weight: bold;">${status2Txt}</td>
+                    <td style="border: 1px solid #adb5bd; padding: 6px; text-align: center; font-weight: bold;">+${poin}</td>
+                  </tr>
+                `;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+
+      window.print();
+    }
+
+    function render() {
+      const root = document.getElementById('slide-root');
+      if (!root) return;
+
+      const pages = {
+        1: renderSlide1,
+        2: renderSlide2,
+        3: renderSlide3,
+        4: renderSlide4,
+        5: renderSlide5,
+        6: renderSlide6,
+        7: renderSlide7,
+        8: renderSlide8,
+        9: renderSlide9,
+        10: renderSlide10,
+        11: renderSlide11
+      };
+
+      const viewFn = pages[state.page] || renderSlide1;
+      root.innerHTML = viewFn();
+    }
+
+    window.onload = function () {
+      scaleStage();
+      render();
+    };
+  </script>
+</body>
+</html>
